@@ -1,0 +1,6 @@
+---
+title: "Anime"
+url: "/anime/"
+---
+
+

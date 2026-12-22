@@ -1,0 +1,203 @@
+{
+  "id": 886,
+  "name": "Lupin the 3rd",
+  "cast": [
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Chikao Ōtsuka",
+      "person_id": "2171"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Yukiko Nikaidō",
+      "person_id": "10329"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        },
+        {
+          "person": "Isao Takahata",
+          "person_id": "773"
+        },
+        {
+          "person": "Masaaki Ōsumi",
+          "person_id": "10588"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Sōji Yoshikawa",
+          "person_id": "4056"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Tatsuo Tamura",
+          "person_id": "5814"
+        },
+        {
+          "person": "Tadaaki Yamazaki",
+          "person_id": "10321"
+        },
+        {
+          "person": "Kiyoshi Miyata",
+          "person_id": "10322"
+        },
+        {
+          "person": "Atsushi Yamatoya",
+          "person_id": "10323"
+        },
+        {
+          "person": "Tōru Sawaki",
+          "person_id": "10324"
+        },
+        {
+          "person": "Mon Shichijō",
+          "person_id": "10326"
+        },
+        {
+          "person": "Shunichirō Koyama",
+          "person_id": "10327"
+        },
+        {
+          "person": "Kazuichi Tsurumi",
+          "person_id": "10355"
+        },
+        {
+          "person": "Seiji Matsuoka",
+          "person_id": "10356"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Osamu Dezaki",
+          "person_id": "65"
+        },
+        {
+          "person": "Minoru Okazaki",
+          "person_id": "1094"
+        },
+        {
+          "person": "Masahiro Sasaki",
+          "person_id": "3374"
+        },
+        {
+          "person": "Sōji Yoshikawa",
+          "person_id": "4056"
+        },
+        {
+          "person": "Norio Yazawa",
+          "person_id": "5467"
+        },
+        {
+          "person": "Kenzō Koizumi",
+          "person_id": "5778"
+        },
+        {
+          "person": "Tameo Kohanawa",
+          "person_id": "8552"
+        },
+        {
+          "person": "Haruo Takahashi",
+          "person_id": "10350"
+        },
+        {
+          "person": "Satoshi Dezaki",
+          "person_id": "11271"
+        },
+        {
+          "person": "Kazunori Tanahashi",
+          "person_id": "19467"
+        },
+        {
+          "person": "Seiji Okuda",
+          "person_id": "128474"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Takeo Yamashita",
+          "person_id": "10328"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original Manga",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    }
+  ]
+}

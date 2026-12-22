@@ -1,0 +1,261 @@
+{
+  "id": 15284,
+  "name": "Lupin III vs. Detective Conan The Movie",
+  "cast": [
+    {
+      "role": "Conan Edogawa",
+      "person": "Minami Takayama",
+      "person_id": "845"
+    },
+    {
+      "role": "Emilio Baretti",
+      "person": "Miyu Irino",
+      "person_id": "1207"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Claudia",
+      "person": "Natsuna",
+      "person_id": "90397"
+    },
+    {
+      "role": "Allen Smithy",
+      "person": "Seiyō Uchino",
+      "person_id": "124167"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Atsushi Maekawa",
+          "person_id": "64265"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Naoki Hishikawa",
+          "person_id": "5831"
+        },
+        {
+          "person": "Susumu Nishizawa",
+          "person_id": "7756"
+        },
+        {
+          "person": "Hideaki Ōba",
+          "person_id": "8840"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Katsuo Ōno",
+          "person_id": "4884"
+        },
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        },
+        {
+          "person": "Gōshō Aoyama",
+          "person_id": "4883"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Masaru Satō",
+          "person_id": "24"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hideaki Yoshio",
+          "person_id": "1721"
+        },
+        {
+          "person": "Shinsuke Ishikawa",
+          "person_id": "4470"
+        },
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        },
+        {
+          "person": "Noriyuki Fukuda",
+          "person_id": "7513"
+        },
+        {
+          "person": "Seiji Muta",
+          "person_id": "9235"
+        },
+        {
+          "person": "Takuya Wada",
+          "person_id": "13056"
+        },
+        {
+          "person": "Yoshiharu Shimizu",
+          "person_id": "14429"
+        },
+        {
+          "person": "Yuko Iwasa",
+          "person_id": "19929"
+        },
+        {
+          "person": "Mariko Ishikawa",
+          "person_id": "47471"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Hiroyasu Oda",
+          "person_id": "51194"
+        },
+        {
+          "person": "Takashi Sano",
+          "person_id": "149963"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yasuo Urakami",
+          "person_id": "2949"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Tatsuo Noguchi",
+          "person_id": "59677"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Seiji Okuda",
+          "person_id": "2019"
+        },
+        {
+          "person": "Masakazu Kubo",
+          "person_id": "8469"
+        },
+        {
+          "person": "Hiroyuki Fujikado",
+          "person_id": "40767"
+        },
+        {
+          "person": "Rikio Yoshida",
+          "person_id": "90456"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Isato Yonekura",
+          "person_id": "79571"
+        },
+        {
+          "person": "Takuya Itō",
+          "person_id": "81087"
+        },
+        {
+          "person": "Takeshi Yamakawa",
+          "person_id": "90520"
+        },
+        {
+          "person": "Naoki Iwasa",
+          "person_id": "104555"
+        }
+      ]
+    }
+  ]
+}

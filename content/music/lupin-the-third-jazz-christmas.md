@@ -1,0 +1,32 @@
+---
+title: "Lupin the Third Jazz Christmas"
+url: "/music/lupin-the-third-jazz-christmas/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-the-third-jazz-christmas.jpg"
+year: "2003"
+weight: 36
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84800"
+  - label: "Release Date"
+    value: "2003 November 21"
+  - label: "Price"
+    value: "2500¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Yuji Ohno Trio & Friends (all tracks)"
+tracks:
+  - "Jingle Bells"
+  - "Rudolph the Red-Nosed Reindeer"
+  - "Holy but Easy"
+  - "Santa Claus Is Coming to Town"
+  - "Greensleeves"
+  - "Love Squall"
+  - "White Christmas"
+  - "Candlelight"
+  - "Winter Wonderland"
+  - "The Christmas Song"
+---

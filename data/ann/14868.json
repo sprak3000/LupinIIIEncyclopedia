@@ -1,0 +1,398 @@
+{
+  "id": 14868,
+  "name": "Bakumatsu Gijinden Roman",
+  "cast": [
+    {
+      "role": "Gennai Hiraga",
+      "person": "Kenichi Ogata",
+      "person_id": "284"
+    },
+    {
+      "role": "Manjirō \"Roman\" Tasukeya",
+      "person": "Kazuya Nakai",
+      "person_id": "551"
+    },
+    {
+      "role": "Sanosuke Kitagiri",
+      "person": "Hiroshi Yanaka",
+      "person_id": "635"
+    },
+    {
+      "role": "Jirokichi",
+      "person": "Issei Futamata",
+      "person_id": "1015"
+    },
+    {
+      "role": "Conty",
+      "person": "Hiroaki Miura",
+      "person_id": "1377"
+    },
+    {
+      "role": "Yasuhiro Togawa",
+      "person": "Chihiro Suzuki",
+      "person_id": "1447"
+    },
+    {
+      "role": "Yanagisawa",
+      "person": "Fumihiko Tachiki",
+      "person_id": "1465"
+    },
+    {
+      "role": "Hans von Rubelt",
+      "person": "Takashi Matsuyama",
+      "person_id": "3123"
+    },
+    {
+      "role": "Magoichi Suzuki",
+      "person": "Kenichi Suzumura",
+      "person_id": "5894"
+    },
+    {
+      "role": "Kanbe Kuroda",
+      "person": "Kazuya Ichijō",
+      "person_id": "7781"
+    },
+    {
+      "role": "Koharu (Kazarihashi no Koharu)",
+      "person": "Eri Kitamura",
+      "person_id": "13838"
+    },
+    {
+      "role": "Perry",
+      "person": "Hiroki Yasumoto",
+      "person_id": "30785"
+    },
+    {
+      "role": "Orin",
+      "person": "Kanako Miyamoto",
+      "person_id": "63380"
+    },
+    {
+      "role": "Okuni",
+      "person": "Maaya Uchida",
+      "person_id": "94314"
+    },
+    {
+      "role": "Kanade Yorozuhachiman",
+      "person": "Saori Sudo",
+      "person_id": "106467"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hirofumi Ogura",
+          "person_id": "21893"
+        }
+      ]
+    },
+    {
+      "task": "Series Composition",
+      "people": [
+        {
+          "person": "Tatsuto Higuchi",
+          "person_id": "46001"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Atsuhiro Tomioka",
+          "person_id": "1623"
+        },
+        {
+          "person": "Chinatsu Hōjō",
+          "person_id": "10733"
+        },
+        {
+          "person": "Tatsuto Higuchi",
+          "person_id": "46001"
+        },
+        {
+          "person": "Yasuhiko Tamura",
+          "person_id": "83295"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        },
+        {
+          "person": "Osamu Nabeshima",
+          "person_id": "4648"
+        },
+        {
+          "person": "Kiyoshi Egami",
+          "person_id": "4891"
+        },
+        {
+          "person": "Yasuo Iwamoto",
+          "person_id": "5854"
+        },
+        {
+          "person": "Tetsu Kimura",
+          "person_id": "8358"
+        },
+        {
+          "person": "Hirofumi Ogura",
+          "person_id": "21893"
+        },
+        {
+          "person": "Toshihiro Kikuchi",
+          "person_id": "34500"
+        },
+        {
+          "person": "Hirotaka Marufuji",
+          "person_id": "46536"
+        },
+        {
+          "person": "Shinobu Sasaki",
+          "person_id": "81296"
+        }
+      ]
+    },
+    {
+      "task": "Episode Director",
+      "people": [
+        {
+          "person": "Kiyoshi Egami",
+          "person_id": "4891"
+        },
+        {
+          "person": "Hiroshi Kurimoto",
+          "person_id": "12551"
+        },
+        {
+          "person": "Nana Harada",
+          "person_id": "21295"
+        },
+        {
+          "person": "Hirofumi Ogura",
+          "person_id": "21893"
+        },
+        {
+          "person": "Yūsuke Onoda",
+          "person_id": "80280"
+        },
+        {
+          "person": "Tomio Yamauchi",
+          "person_id": "81309"
+        },
+        {
+          "person": "Hironori Aoyagi",
+          "person_id": "87254"
+        },
+        {
+          "person": "Michiyo Maeda",
+          "person_id": "99999"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Hirofumi Ogura",
+          "person_id": "21893"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Hiroshi Takaki",
+          "person_id": "38376"
+        }
+      ]
+    },
+    {
+      "task": "Original Character Design",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Hyun Soo Kim",
+          "person_id": "44617"
+        },
+        {
+          "person": "Ju Seon Cha",
+          "person_id": "73505"
+        },
+        {
+          "person": "Sun Hwan Park",
+          "person_id": "77031"
+        },
+        {
+          "person": "Dae Hee Lee",
+          "person_id": "90763"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hiroshi Shimizu",
+          "person_id": "1715"
+        },
+        {
+          "person": "Atsushi Aono",
+          "person_id": "5113"
+        },
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Rie Nakajima",
+          "person_id": "9095"
+        },
+        {
+          "person": "Shinichirō Minami",
+          "person_id": "10708"
+        },
+        {
+          "person": "Hirohide Shikishima",
+          "person_id": "11721"
+        },
+        {
+          "person": "Daisuke Saitō",
+          "person_id": "12095"
+        },
+        {
+          "person": "Shinichiro Takagi",
+          "person_id": "22432"
+        },
+        {
+          "person": "Tomohiro Koyama",
+          "person_id": "26748"
+        },
+        {
+          "person": "Kazuko Hayakawa",
+          "person_id": "30031"
+        },
+        {
+          "person": "Madoka Ozawa",
+          "person_id": "41316"
+        },
+        {
+          "person": "Gi Nam Kim",
+          "person_id": "58652"
+        },
+        {
+          "person": "Tomoyuki Kanno",
+          "person_id": "62389"
+        },
+        {
+          "person": "Hee Kyu Jang",
+          "person_id": "65046"
+        },
+        {
+          "person": "Jae Sun Heo",
+          "person_id": "75380"
+        },
+        {
+          "person": "Jeon Jong Lee",
+          "person_id": "89819"
+        },
+        {
+          "person": "Hyuk Jung Kwon",
+          "person_id": "97371"
+        },
+        {
+          "person": "Hyun-Jung Lee",
+          "person_id": "113511"
+        }
+      ]
+    },
+    {
+      "task": "Art design",
+      "people": [
+        {
+          "person": "Kazushige Kanehira",
+          "person_id": "39282"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Kengo Kawazoe",
+          "person_id": "106319"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Seon Ki Ham",
+          "person_id": "34899"
+        },
+        {
+          "person": "Tatsuo Noguchi",
+          "person_id": "59677"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Shinsaku Hatta",
+          "person_id": "16601"
+        },
+        {
+          "person": "Hirokuni Maeyama",
+          "person_id": "26961"
+        },
+        {
+          "person": "Hideyuki Nanba",
+          "person_id": "59952"
+        },
+        {
+          "person": "Gorō Shinjuku",
+          "person_id": "82780"
+        },
+        {
+          "person": "Hiroshi Ukai",
+          "person_id": "84942"
+        },
+        {
+          "person": "Tatsuya Umino",
+          "person_id": "118047"
+        },
+        {
+          "person": "Yumi Terauchi",
+          "person_id": "118048"
+        }
+      ]
+    }
+  ]
+}

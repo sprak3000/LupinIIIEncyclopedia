@@ -1,0 +1,191 @@
+{
+  "id": 2063,
+  "name": "Lupin III: Voyage to Danger",
+  "cast": [
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Masaaki Ōsumi",
+          "person_id": "10588"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Masaharu Okuwaki",
+          "person_id": "15373"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Masaharu Okuwaki",
+          "person_id": "15373"
+        },
+        {
+          "person": "Akira Mano",
+          "person_id": "21227"
+        },
+        {
+          "person": "Toshiyuki Fukai",
+          "person_id": "56238"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hisashi Eguchi",
+          "person_id": "130746"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Tsutomu Ishigaki",
+          "person_id": "6615"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hiroyuki Horiuchi",
+          "person_id": "69"
+        },
+        {
+          "person": "Madoka Hirayama",
+          "person_id": "10619"
+        },
+        {
+          "person": "Shigeo Akahori",
+          "person_id": "12881"
+        },
+        {
+          "person": "Tamotsu Tanaka",
+          "person_id": "38809"
+        },
+        {
+          "person": "Tetsuya Kumagai",
+          "person_id": "70840"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Hidehiko Takei",
+          "person_id": "2001"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Mikihiro Iwata",
+          "person_id": "10145"
+        },
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "22788"
+        },
+        {
+          "person": "Hibiki Ito",
+          "person_id": "36189"
+        }
+      ]
+    }
+  ]
+}

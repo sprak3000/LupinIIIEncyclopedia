@@ -1,0 +1,31 @@
+---
+title: "Lupin the Third Jazz the 3rd (Funky & Pop)"
+url: "/music/lupin-the-third-jazz-the-3rd-funky-pop/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-the-third-jazz-the-3rd-funky-pop.jpg"
+year: "2001"
+weight: 29
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84728"
+  - label: "Release Date"
+    value: "2001 March 16"
+  - label: "Price"
+    value: "2500¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Theme from Lupin the 3rd (Funky & Pop version)"
+  - "Woman from Memphis"
+  - "Treasures of Time (Funky & Pop version)"
+  - "Mayflower"
+  - "Tell Me Baby"
+  - "Zenigata Rock"
+  - "The Third"
+  - "Hey! Mr.Lucky"
+  - "Memory of Smile"
+---

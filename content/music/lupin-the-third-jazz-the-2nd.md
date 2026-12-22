@@ -1,0 +1,32 @@
+---
+title: "Lupin the Third Jazz the 2nd"
+url: "/music/lupin-the-third-jazz-the-2nd/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-the-third-jazz-the-2nd.jpg"
+year: "2000"
+weight: 26
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84702"
+  - label: "Release Date"
+    value: "2000 May 24"
+  - label: "Price"
+    value: "2500¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Lupin the Third"
+  - "Bourbon Street Lullaby"
+  - "Take Me"
+  - "Deep Night Call"
+  - "Treasures of Time"
+  - "He's Gone"
+  - "Stolen Moments"
+  - "Adios Santiago (But I'll Never Forget You.)"
+  - "Cat Walk"
+  - "Heartbreak Journey"
+---

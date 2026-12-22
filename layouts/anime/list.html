@@ -1,0 +1,72 @@
+{{ define "main" }}
+{{- $animeRoot := site.GetPage "/anime" -}}
+{{- $all := where $animeRoot.RegularPagesRecursive "Params.anime_group" "!=" nil -}}
+{{- $groups := slice
+  (dict "key" "pilot-film" "label" "Pilot Film" "url" "/anime/pilot-film/")
+  (dict "key" "tv-series" "label" "TV Series" "url" "/anime/tv-series/")
+  (dict "key" "theatrical-films" "label" "Theatrical Films" "url" "/anime/theatrical-films/")
+  (dict "key" "tv-specials" "label" "TV Specials" "url" "/anime/tv-specials/")
+  (dict "key" "ova" "label" "OVA" "url" "/anime/original-video-animation/")
+  (dict "key" "non-lupin" "label" "Non-Lupin Works" "url" "/anime/non-lupin/")
+-}}
+{{- $initial := "ALL" -}}
+{{- if eq .RelPermalink "/anime/tv-series/" -}}{{- $initial = "brand:tv-series" -}}{{- end -}}
+{{- if eq .RelPermalink "/anime/theatrical-films/" -}}{{- $initial = "brand:theatrical-films" -}}{{- end -}}
+{{- if eq .RelPermalink "/anime/tv-specials/" -}}{{- $initial = "brand:tv-specials" -}}{{- end -}}
+{{- if eq .RelPermalink "/anime/original-video-animation/" -}}{{- $initial = "brand:ova" -}}{{- end -}}
+{{- if eq .RelPermalink "/anime/non-lupin/" -}}{{- $initial = "brand:non-lupin" -}}{{- end -}}
+
+<div class="page-header">
+  <h1>Anime</h1>
+</div>
+
+<div class="games-sidebar-layout">
+  <nav class="games-side-panel" aria-label="Anime categories" id="games-side-nav">
+    <button type="button" class="side-btn{{ if eq $initial "ALL" }} active{{ end }}" data-sf="ALL" aria-pressed="{{ if eq $initial "ALL" }}true{{ else }}false{{ end }}">
+      <span>All Anime</span><span class="side-cnt">{{ len $all }}</span>
+    </button>
+    {{- range $g := $groups -}}
+      {{- $items := where $all "Params.anime_group" $g.key -}}
+      {{- $sf := printf "brand:%s" $g.key -}}
+      {{- if gt (len $items) 0 -}}
+      <button type="button" class="side-btn{{ if eq $initial $sf }} active{{ end }}" data-sf="{{ $sf }}" aria-pressed="{{ if eq $initial $sf }}true{{ else }}false{{ end }}">
+        <span>{{ $g.label }}</span><span class="side-cnt">{{ len $items }}</span>
+      </button>
+      {{- end -}}
+    {{- end -}}
+  </nav>
+
+  <div class="games-main-col">
+    <div class="gallery-grid" id="games-grid">
+    {{- range $g := $groups -}}
+      {{- $sf := printf "brand:%s" $g.key -}}
+      {{- $hidden := and (ne $initial "ALL") (ne $initial $sf) -}}
+      {{- range (where $all "Params.anime_group" $g.key).ByWeight -}}
+      {{- $p := . -}}
+      <a class="tile" href="{{ .RelPermalink }}" data-brand="{{ .Params.anime_group }}" data-sys="{{ .Params.anime_group }}"{{ if $hidden }} style="display:none"{{ end }}>
+        <div class="tile-media">
+          {{- with .Params.image -}}
+            <img class="cover" src="{{ . }}" alt="" loading="lazy" />
+          {{- else -}}
+            <span class="tile-placeholder">{{ $p.Title }}</span>
+          {{- end -}}
+        </div>
+        <div class="tile-body">
+          <div class="tile-title-row">
+            <div class="tile-title">{{ .Title }}</div>
+            {{- with .Params.jacket -}}
+              <span class="jacket-pill jacket-{{ . }}">{{ . | title }}</span>
+            {{- end -}}
+          </div>
+          <div class="tile-tags">
+            {{- with .Params.category_label -}}<span class="cart-tag cart-tag-inline">{{ . }}</span>{{- end -}}
+            {{- with .Params.year -}}<span class="cart-tag cart-tag-inline">{{ . }}</span>{{- end -}}
+          </div>
+        </div>
+      </a>
+      {{- end -}}
+    {{- end -}}
+    </div>
+  </div>
+</div>
+{{ end }}

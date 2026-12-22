@@ -1,0 +1,181 @@
+{
+  "id": 642,
+  "name": "Lupin III: The Legend of the Gold of Babylon",
+  "cast": [
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Shigetsugu Yoshida",
+          "person_id": "9441"
+        },
+        {
+          "person": "Seijun Suzuki",
+          "person_id": "10359"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Yoshio Urasawa",
+          "person_id": "8516"
+        },
+        {
+          "person": "Atsushi Yamatoya",
+          "person_id": "10323"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Tameo Kohanawa",
+          "person_id": "8552"
+        },
+        {
+          "person": "Hidetoshi Owashi",
+          "person_id": "9434"
+        },
+        {
+          "person": "Shigetsugu Yoshida",
+          "person_id": "9441"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Tatsuo Yanagino",
+          "person_id": "9433"
+        },
+        {
+          "person": "Hidetoshi Owashi",
+          "person_id": "9434"
+        },
+        {
+          "person": "Yūzō Aoki",
+          "person_id": "10364"
+        }
+      ]
+    },
+    {
+      "task": "Art",
+      "people": [
+        {
+          "person": "Tsutomu Ishigaki",
+          "person_id": "6615"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Tatsuo Yanagino",
+          "person_id": "9433"
+        },
+        {
+          "person": "Hidetoshi Owashi",
+          "person_id": "9434"
+        },
+        {
+          "person": "Yūzō Aoki",
+          "person_id": "10364"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Seiji Suzuki",
+          "person_id": "585"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Hidehiko Takei",
+          "person_id": "2001"
+        },
+        {
+          "person": "Tetsuo Katayama",
+          "person_id": "9429"
+        },
+        {
+          "person": "Hisashichi Sano",
+          "person_id": "63937"
+        }
+      ]
+    }
+  ]
+}

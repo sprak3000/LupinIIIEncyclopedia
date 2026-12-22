@@ -1,0 +1,179 @@
+{
+  "id": 2094,
+  "name": "Lupin III: The Pursuit of Harimao's Treasure",
+  "cast": [
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Osamu Dezaki",
+          "person_id": "65"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Shinzō Fujita",
+          "person_id": "4565"
+        },
+        {
+          "person": "Shoji Yonemura",
+          "person_id": "8134"
+        },
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Osamu Dezaki",
+          "person_id": "65"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Hiroshi Matsuzono",
+          "person_id": "11798"
+        },
+        {
+          "person": "Masato Satō",
+          "person_id": "16034"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yukihiro Shibutani",
+          "person_id": "8102"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hirotoshi Takaya",
+          "person_id": "3631"
+        },
+        {
+          "person": "Yoshiharu Shimizu",
+          "person_id": "14429"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Hirotoshi Takaya",
+          "person_id": "3631"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        }
+      ]
+    }
+  ]
+}

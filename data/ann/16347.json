@@ -1,0 +1,465 @@
+{
+  "id": 16347,
+  "name": "Lupin III: Part IV",
+  "cast": [
+    {
+      "role": "Leonardo da Vinci",
+      "person": "Kazuhiko Inoue",
+      "person_id": "722"
+    },
+    {
+      "role": "Inspector Koichi Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "1009"
+    },
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Robson Zuccoli",
+      "person": "Jin Yamanoi",
+      "person_id": "2377"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Nyx",
+      "person": "Shunsuke Sakuya",
+      "person_id": "16479"
+    },
+    {
+      "role": "Kou Uraga",
+      "person": "Eiji Hanawa",
+      "person_id": "19600"
+    },
+    {
+      "role": "Percival Gibbons",
+      "person": "Shinshū Fuji",
+      "person_id": "86878"
+    },
+    {
+      "role": "Rebecca Rossellini",
+      "person": "Yukiyo Fujii",
+      "person_id": "87791"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        }
+      ]
+    },
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        }
+      ]
+    },
+    {
+      "task": "Series Composition",
+      "people": [
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "166892"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Tatsurō Inamoto",
+          "person_id": "95752"
+        },
+        {
+          "person": "Tomohiro Suzuki",
+          "person_id": "100976"
+        },
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "101926"
+        },
+        {
+          "person": "Erika Yoshida",
+          "person_id": "103124"
+        },
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "166892"
+        },
+        {
+          "person": "Ryosuke Fujizawa",
+          "person_id": "174641"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        },
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        },
+        {
+          "person": "Masayuki Kojima",
+          "person_id": "2637"
+        },
+        {
+          "person": "Kiyoshi Egami",
+          "person_id": "4891"
+        },
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        },
+        {
+          "person": "Masatsugu Arakawa",
+          "person_id": "8230"
+        },
+        {
+          "person": "Yuu Kou",
+          "person_id": "24730"
+        },
+        {
+          "person": "Keiichirō Kawaguchi",
+          "person_id": "39496"
+        },
+        {
+          "person": "Yūki Ukai",
+          "person_id": "55124"
+        },
+        {
+          "person": "Masahiro Mukai",
+          "person_id": "75018"
+        },
+        {
+          "person": "Hiro Kaburagi",
+          "person_id": "78585"
+        },
+        {
+          "person": "Osamu Kobayashi",
+          "person_id": "106093"
+        },
+        {
+          "person": "Takashi Sano",
+          "person_id": "149963"
+        }
+      ]
+    },
+    {
+      "task": "Episode Director",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        },
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        },
+        {
+          "person": "Hiromichi Matano",
+          "person_id": "3023"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        },
+        {
+          "person": "Keiko Oyamada",
+          "person_id": "6649"
+        },
+        {
+          "person": "Kenichi Maejima",
+          "person_id": "9544"
+        },
+        {
+          "person": "Yoshitaka Nagaoka",
+          "person_id": "10168"
+        },
+        {
+          "person": "Yasumi Mikamoto",
+          "person_id": "10375"
+        },
+        {
+          "person": "Hisaya Takabayashi",
+          "person_id": "30135"
+        },
+        {
+          "person": "Ryōsuke Senbo",
+          "person_id": "41491"
+        },
+        {
+          "person": "Tomoya Takahashi",
+          "person_id": "75435"
+        },
+        {
+          "person": "Masaki Utsunomiya",
+          "person_id": "88014"
+        },
+        {
+          "person": "Hiroshi Ikehata",
+          "person_id": "89837"
+        },
+        {
+          "person": "Takuma Hirabayashi",
+          "person_id": "98570"
+        },
+        {
+          "person": "Osamu Kobayashi",
+          "person_id": "106093"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hisao Yokobori",
+          "person_id": "6454"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yasuhiro Yamako",
+          "person_id": "46070"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Hisao Yokobori",
+          "person_id": "6454"
+        },
+        {
+          "person": "Teiichi Takiguchi",
+          "person_id": "6646"
+        },
+        {
+          "person": "Koji Yamakawa",
+          "person_id": "13450"
+        },
+        {
+          "person": "Kōichi Suenaga",
+          "person_id": "22603"
+        },
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "72184"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Narumi Kakinouchi",
+          "person_id": "464"
+        },
+        {
+          "person": "Hiroshi Shimizu",
+          "person_id": "1715"
+        },
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        },
+        {
+          "person": "Teiichi Takiguchi",
+          "person_id": "6646"
+        },
+        {
+          "person": "Yukari Kobayashi",
+          "person_id": "8406"
+        },
+        {
+          "person": "Hiroaki Noguchi",
+          "person_id": "9094"
+        },
+        {
+          "person": "Sadahiko Sakamaki",
+          "person_id": "9240"
+        },
+        {
+          "person": "Tomonori Kogawa",
+          "person_id": "10732"
+        },
+        {
+          "person": "Kazuhiro Koyama",
+          "person_id": "11467"
+        },
+        {
+          "person": "Hatsuki Tsuji",
+          "person_id": "12531"
+        },
+        {
+          "person": "Koji Yamakawa",
+          "person_id": "13450"
+        },
+        {
+          "person": "Teiichi Takiguchi",
+          "person_id": "18573"
+        },
+        {
+          "person": "Takurō Shinbo",
+          "person_id": "20775"
+        },
+        {
+          "person": "Kōichi Suenaga",
+          "person_id": "22603"
+        },
+        {
+          "person": "Shiro Kudaka",
+          "person_id": "27994"
+        },
+        {
+          "person": "Yōichi Takada",
+          "person_id": "46077"
+        },
+        {
+          "person": "Yumiko Shirai",
+          "person_id": "47547"
+        },
+        {
+          "person": "Hirotaka Nii",
+          "person_id": "51618"
+        },
+        {
+          "person": "Mika Sawada",
+          "person_id": "51935"
+        },
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "72184"
+        },
+        {
+          "person": "Daisuke Sakō",
+          "person_id": "105956"
+        }
+      ]
+    },
+    {
+      "task": "Art design",
+      "people": [
+        {
+          "person": "Jirō Kōno",
+          "person_id": "7144"
+        },
+        {
+          "person": "Satoru Utsunomiya",
+          "person_id": "9252"
+        },
+        {
+          "person": "Takashi Miyano",
+          "person_id": "15448"
+        },
+        {
+          "person": "Yasuhiro Yamako",
+          "person_id": "46070"
+        },
+        {
+          "person": "Hiroshi Matsumoto",
+          "person_id": "204480"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Cgi Director",
+      "people": [
+        {
+          "person": "Kazuhiro Tamura",
+          "person_id": "40447"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Jirō Tazawa",
+          "person_id": "18050"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Ryōta Katō",
+          "person_id": "83597"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yū Kiyozono",
+          "person_id": "30812"
+        }
+      ]
+    }
+  ]
+}

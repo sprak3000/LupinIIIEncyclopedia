@@ -1,0 +1,151 @@
+{
+  "id": 641,
+  "name": "Lupin III: The Fuma Conspiracy",
+  "cast": [
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Kaneto Shiozawa",
+      "person_id": "852"
+    },
+    {
+      "role": "Lupin III",
+      "person": "Toshio Furukawa",
+      "person_id": "1011"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Mami Koyama",
+      "person_id": "1249"
+    },
+    {
+      "role": "Kotarō Fūma XIV",
+      "person": "Masashi Hirose",
+      "person_id": "1505"
+    },
+    {
+      "role": "Baba Suminawa",
+      "person": "Kōhei Miyauchi",
+      "person_id": "1534"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Banjō Ginga",
+      "person_id": "1669"
+    },
+    {
+      "role": "Murasaki Suminawa",
+      "person": "Mayumi Shō",
+      "person_id": "8770"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Seizō Katō",
+      "person_id": "9661"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Masayuki Ōzeki",
+          "person_id": "11433"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Makoto Naitō",
+          "person_id": "12287"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Kiyoshi Miyaura",
+          "person_id": "16064"
+        },
+        {
+          "person": "Toshifumi Oda",
+          "person_id": "223702"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original Manga",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Shichirō Kobayashi",
+          "person_id": "251"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Akio Saitō",
+          "person_id": "6555"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Kōji Takeuchi",
+          "person_id": "6642"
+        }
+      ]
+    }
+  ]
+}

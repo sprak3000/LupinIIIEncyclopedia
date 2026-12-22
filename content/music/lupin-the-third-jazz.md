@@ -1,0 +1,31 @@
+---
+title: "Lupin the Third Jazz"
+url: "/music/lupin-the-third-jazz/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-the-third-jazz.jpg"
+year: "1999"
+weight: 17
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84680"
+  - label: "Release Date"
+    value: "1999 October 21"
+  - label: "Price"
+    value: "2400¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Theme from Lupin the 3rd"
+  - "Da Capo of Love"
+  - "Lupin's Love Theme"
+  - "Members Only"
+  - "Zenigata March"
+  - "Funny Walk"
+  - "Fire Treasure"
+  - "Manhattan Joke"
+  - "Love Squall"
+---

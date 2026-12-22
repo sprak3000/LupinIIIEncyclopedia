@@ -1,0 +1,162 @@
+{
+  "id": 2101,
+  "name": "Lupin III: Dragon of Doom",
+  "cast": [
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Masaharu Okuwaki",
+          "person_id": "15373"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Nobuaki Kishima",
+          "person_id": "5448"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Masaharu Okuwaki",
+          "person_id": "15373"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yukihiro Shibutani",
+          "person_id": "8102"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Kazuto Nakazawa",
+          "person_id": "1551"
+        },
+        {
+          "person": "Hirotoshi Takaya",
+          "person_id": "3631"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Ken Satō",
+          "person_id": "27764"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        },
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "22788"
+        },
+        {
+          "person": "Hibiki Ito",
+          "person_id": "36189"
+        }
+      ]
+    }
+  ]
+}

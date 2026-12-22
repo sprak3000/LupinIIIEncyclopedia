@@ -1,0 +1,28 @@
+{{- $id := .Page.Params.ann_id -}}
+{{- if $id -}}
+  {{- $key := printf "%d" $id -}}
+  {{- $ann := index hugo.Data.ann $key -}}
+  {{- if and $ann $ann.staff -}}
+<div class="credit-grid">
+  {{- range $ann.staff -}}
+    <div class="credit-role">{{ .task }}</div>
+    <div class="credit-person">
+      {{- range $i, $person := .people -}}
+        {{- if gt $i 0 }}, {{ end -}}
+        {{- if $person.person_id -}}
+          <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/encyclopedia/people.php?id={{ $person.person_id }}">{{ $person.person }}</a>
+        {{- else -}}
+          {{ $person.person }}
+        {{- end -}}
+      {{- end -}}
+    </div>
+  {{- end -}}
+</div>
+  {{- else -}}
+<p class="muted">No staff entries were returned by the Anime News Network API for this title.</p>
+  {{- end -}}
+<p class="ann-credit">
+  Staff data provided by <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/">Anime News Network</a>.
+  Check their <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/encyclopedia/anime.php?id={{ $id }}">official page</a> for any additional data not supplied through their API.
+</p>
+{{- end -}}

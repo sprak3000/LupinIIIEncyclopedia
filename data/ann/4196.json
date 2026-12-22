@@ -1,0 +1,195 @@
+{
+  "id": 4196,
+  "name": "Mankatsu",
+  "cast": [
+    {
+      "role": "Maria",
+      "person": "Satomi Koorogi",
+      "person_id": "504"
+    },
+    {
+      "role": "Mankatsu Ape",
+      "person": "Daisuke Gōri",
+      "person_id": "871"
+    },
+    {
+      "role": "Yankee",
+      "person": "Matthew Barron",
+      "person_id": "153237"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Shunji Ōga",
+          "person_id": "5770"
+        }
+      ]
+    },
+    {
+      "task": "Series Composition",
+      "people": [
+        {
+          "person": "Yoshio Urasawa",
+          "person_id": "8516"
+        },
+        {
+          "person": "Nobuo Ogizawa",
+          "person_id": "76841"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Yoshio Urasawa",
+          "person_id": "8516"
+        },
+        {
+          "person": "Junichi Miyashita",
+          "person_id": "8815"
+        },
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        },
+        {
+          "person": "Hirohisa Soda",
+          "person_id": "26325"
+        },
+        {
+          "person": "Toshimichi Ōkawa",
+          "person_id": "28604"
+        },
+        {
+          "person": "Nobuo Ogizawa",
+          "person_id": "76841"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Yoshinori Kanemori",
+          "person_id": "4641"
+        }
+      ]
+    },
+    {
+      "task": "Episode Director",
+      "people": [
+        {
+          "person": "Yoshinori Kanemori",
+          "person_id": "4641"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Keita Shiina",
+          "person_id": "142547"
+        },
+        {
+          "person": "Kaeru Mizugaki",
+          "person_id": "284479"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Toshiharu Mizutani",
+          "person_id": "6561"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yoshinori Kanemori",
+          "person_id": "4641"
+        },
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        },
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        },
+        {
+          "person": "Shinichi Yoshikawa",
+          "person_id": "11662"
+        },
+        {
+          "person": "Yūki Kinoshita",
+          "person_id": "13904"
+        },
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        },
+        {
+          "person": "Katsuji Matsumoto",
+          "person_id": "41519"
+        },
+        {
+          "person": "Kimiko Tamai",
+          "person_id": "56098"
+        },
+        {
+          "person": "Yasutaka Hanabusa",
+          "person_id": "63801"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        },
+        {
+          "person": "Michiko Suzuki",
+          "person_id": "9149"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "id": 2092,
+  "name": "Lupin III: The Columbus Files",
+  "cast": [
+    {
+      "role": "Nazaroff",
+      "person": "Shigeru Chiba",
+      "person_id": "427"
+    },
+    {
+      "role": "Rosalia",
+      "person": "Keiko Toda",
+      "person_id": "931"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Burton",
+      "person": "Shūichirō Moriyama",
+      "person_id": "6938"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Rosalia's Father",
+      "person": "Taiten Kusunoki",
+      "person_id": "18813"
+    },
+    {
+      "role": "Barton",
+      "person": "Syuichiro Moriyama",
+      "person_id": "30778"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Shinichi Watanabe",
+          "person_id": "512"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Shinzō Fujita",
+          "person_id": "4565"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Setsuo Takase",
+          "person_id": "23192"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Seiko Akashi",
+          "person_id": "13818"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Toshimitsu Kobayashi",
+          "person_id": "5028"
+        },
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        },
+        {
+          "person": "Hiroshi Yamashita",
+          "person_id": "11637"
+        }
+      ]
+    }
+  ]
+}

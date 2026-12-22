@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="color-scheme" content="dark" />
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ .Title }} | {{ .Site.Title }}{{ end }}</title>
+  <meta name="description" content="{{ with .Description }}{{ . }}{{ else }}{{ .Site.Params.subtitle }}{{ end }}" />
+  {{- $css := resources.Get "css/lupin.css" | minify -}}
+  <style>{{ $css.Content | safeCSS }}@view-transition{navigation:auto;}</style>
+</head>
+<body>
+{{- $animePages := where .Site.RegularPages "Section" "anime" -}}
+{{- $gamePages := where .Site.RegularPages "Section" "games" -}}
+{{- $profilePages := where .Site.RegularPages "Section" "profile" -}}
+{{- $collageImgs := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- if and .Params.image (lt (len $collageImgs) 8) -}}
+    {{- $collageImgs = $collageImgs | append .Params.image -}}
+  {{- end -}}
+{{- end -}}
+
+<a class="skip-link" href="#main-content">Skip to main content</a>
+
+<div class="site-hero-wrap" id="site-hero-wrap">
+  <div class="site-hero-inner">
+    <section class="hero-collage" aria-label="Lupin III Encyclopedia">
+      <div class="hero-collage-grid" aria-hidden="true">
+        {{- range $collageImgs -}}
+          <img src="{{ . }}" alt="" loading="eager" />
+        {{- end -}}
+      </div>
+      <div class="hero-collage-scrim" aria-hidden="true"></div>
+      <div class="hero-collage-content">
+        <a class="hero-title-link" href="{{ "/" | relURL }}">
+          {{- if .IsHome -}}
+          <h1 class="hero-site-title">Lupin III <span>Encyclopedia</span></h1>
+          {{- else -}}
+          <div class="hero-site-title">Lupin III <span>Encyclopedia</span></div>
+          {{- end -}}
+        </a>
+        <p class="lead">{{ .Site.Params.subtitle }}</p>
+      </div>
+    </section>
+  </div>
+</div>
+
+<header class="topbar" id="site-topbar">
+  <div class="topbar-inner">
+    <div class="topbar-left">
+      <a class="brand-link brand-sticky" href="{{ "/" | relURL }}" aria-label="{{ .Site.Title }} home">
+        <span class="brand-badge" aria-hidden="true">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#04120c" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M12 2L4 7v10l8 5 8-5V7l-8-5z"/><path d="M9 12h6"/><path d="M12 9v6"/></svg>
+        </span>
+        <span class="brand-text">
+          <strong>LUPIN III</strong>
+        </span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="{{ "/" | relURL }}" class="nav-home{{ if .IsHome }} active{{ end }}" aria-label="Home"{{ if .IsHome }} aria-current="page"{{ end }}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10.5L12 3l9 7.5"/><path d="M5 9.5V20h5v-6h4v6h5V9.5"/></svg>
+        </a>
+        <a href="{{ "/anime/" | relURL }}" class="{{ if eq .Section "anime" }}active{{ end }}"{{ if eq .Section "anime" }} aria-current="page"{{ end }}>Anime</a>
+        <a href="{{ "/live-action/" | relURL }}" class="{{ if eq .Section "live-action" }}active{{ end }}"{{ if eq .Section "live-action" }} aria-current="page"{{ end }}>Live-Action</a>
+        <a href="{{ "/manga/" | relURL }}" class="{{ if eq .Section "manga" }}active{{ end }}"{{ if eq .Section "manga" }} aria-current="page"{{ end }}>Manga</a>
+        <a href="{{ "/games/" | relURL }}" class="{{ if eq .Section "games" }}active{{ end }}"{{ if eq .Section "games" }} aria-current="page"{{ end }}>Games</a>
+        <a href="{{ "/music/" | relURL }}" class="{{ if eq .Section "music" }}active{{ end }}"{{ if eq .Section "music" }} aria-current="page"{{ end }}>Music</a>
+        <a href="{{ "/profile/" | relURL }}" class="{{ if eq .Section "profile" }}active{{ end }}"{{ if eq .Section "profile" }} aria-current="page"{{ end }}>Profiles</a>
+        <a href="{{ "/random-loot/" | relURL }}" class="{{ if eq .Section "random-loot" }}active{{ end }}"{{ if eq .Section "random-loot" }} aria-current="page"{{ end }}>Random Loot</a>
+      </nav>
+    </div>
+    <div class="search-wrap" role="search">
+      <input id="site-search" class="search-box" type="search" placeholder="Search films, series, games, profiles..." autocomplete="off" aria-label="Search Lupin III Encyclopedia" aria-controls="search-results" aria-expanded="false" />
+      <div id="search-results" class="search-results" aria-live="polite"></div>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" class="container" tabindex="-1">
+  {{ block "main" . }}{{ end }}
+</main>
+
+<div id="site-lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Enlarged image preview" hidden>
+  <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close preview">&times;</button>
+  <figure class="lightbox-figure">
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+    <figcaption id="lightbox-caption" class="lightbox-caption" hidden></figcaption>
+  </figure>
+</div>
+
+<footer class="site-footer">
+  The Lupin III Encyclopedia is &copy; {{ now.Year }} by Luis A. Cruz. All rights reserved.
+</footer>
+
+<script>
+(function () {
+  var heroWrap = document.getElementById('site-hero-wrap');
+  var topbar = document.getElementById('site-topbar');
+  if (heroWrap && topbar && 'IntersectionObserver' in window) {
+    var obs = new IntersectionObserver(function (entries) {
+      topbar.classList.toggle('is-stuck', !entries[0].isIntersecting);
+    }, { threshold: 0 });
+    obs.observe(heroWrap);
+  }
+
+  // Global search
+  var input = document.getElementById('site-search');
+  var box = document.getElementById('search-results');
+  var indexData = null;
+  var indexUrl = {{ "index.json" | relURL }};
+
+  function escHtml(s) {
+    return String(s || '').replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  function loadIndex() {
+    if (indexData) return Promise.resolve(indexData);
+    return fetch(indexUrl).then(function (r) { return r.json(); }).then(function (d) {
+      indexData = d;
+      return d;
+    });
+  }
+
+  function renderResults(q) {
+    q = q.trim().toLowerCase();
+    if (!q) {
+      box.classList.remove('open');
+      box.innerHTML = '';
+      if (input) input.setAttribute('aria-expanded', 'false');
+      return;
+    }
+    loadIndex().then(function (items) {
+      var hits = items.filter(function (it) {
+        return (it.title || '').toLowerCase().indexOf(q) !== -1 ||
+               (it.category || '').toLowerCase().indexOf(q) !== -1 ||
+               (it.year || '').toLowerCase().indexOf(q) !== -1 ||
+               (it.jacket || '').toLowerCase().indexOf(q) !== -1;
+      }).slice(0, 14);
+      if (!hits.length) {
+        box.innerHTML = '<div class="search-item"><span>No matches for "' + escHtml(q) + '"</span></div>';
+      } else {
+        box.innerHTML = hits.map(function (it) {
+          var meta = [it.category, it.year].filter(Boolean).join(' · ');
+          return '<a class="search-item" href="' + it.url + '"><span>' + escHtml(it.title) + '</span><span class="search-item-meta">' + escHtml(meta) + '</span></a>';
+        }).join('');
+      }
+      box.classList.add('open');
+      if (input) input.setAttribute('aria-expanded', 'true');
+    });
+  }
+
+  if (input && box) {
+    input.addEventListener('input', function () { renderResults(input.value); });
+    input.addEventListener('focus', function () { if (input.value.trim()) renderResults(input.value); });
+    input.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        box.classList.remove('open');
+        input.setAttribute('aria-expanded', 'false');
+        input.blur();
+      } else if (e.key === 'ArrowDown' && box.classList.contains('open')) {
+        var first = box.querySelector('a.search-item');
+        if (first) { e.preventDefault(); first.focus(); }
+      }
+    });
+    box.addEventListener('keydown', function (e) {
+      var links = Array.prototype.slice.call(box.querySelectorAll('a.search-item'));
+      var idx = links.indexOf(document.activeElement);
+      if (e.key === 'ArrowDown' && idx >= 0) {
+        e.preventDefault();
+        links[(idx + 1) % links.length].focus();
+      } else if (e.key === 'ArrowUp' && idx >= 0) {
+        e.preventDefault();
+        if (idx === 0) input.focus();
+        else links[idx - 1].focus();
+      } else if (e.key === 'Escape') {
+        box.classList.remove('open');
+        input.setAttribute('aria-expanded', 'false');
+        input.focus();
+      }
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest('.search-wrap')) {
+        box.classList.remove('open');
+        input.setAttribute('aria-expanded', 'false');
+      }
+    });
+  }
+
+  // Lightbox modal
+  var lb = document.getElementById('site-lightbox');
+  var lbImg = document.getElementById('lightbox-img');
+  var lbCap = document.getElementById('lightbox-caption');
+  var lbClose = document.getElementById('lightbox-close');
+  var lastFocused = null;
+
+  function decodeEntities(s) {
+    if (!s) return '';
+    var ta = document.createElement('textarea');
+    ta.innerHTML = String(s);
+    return ta.value;
+  }
+
+  function openLightbox(src, alt, caption) {
+    if (!lb || !lbImg) return;
+    lastFocused = document.activeElement;
+    lbImg.src = src;
+    lbImg.alt = alt || caption || '';
+    if (lbCap) {
+      var text = (caption || '').trim();
+      var safeHtml = escHtml(text)
+        .replace(/&lt;(\/?(?:strong|em))&gt;/gi, '<$1>')
+        .replace(/&lt;br\s*\/?&gt;/gi, '<br>');
+      lbCap.innerHTML = safeHtml;
+      lbCap.hidden = !text;
+    }
+    lb.hidden = false;
+    lb.classList.add('open');
+    if (lbClose) lbClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lb) return;
+    lb.classList.remove('open');
+    lb.hidden = true;
+    if (lbImg) lbImg.src = '';
+    if (lbCap) { lbCap.textContent = ''; lbCap.hidden = true; }
+    if (lastFocused && lastFocused.focus) lastFocused.focus();
+  }
+
+  if (lb) {
+    lb.addEventListener('click', function (e) {
+      if (e.target === lb || e.target === lbClose) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (!lb.classList.contains('open')) return;
+      if (e.key === 'Escape') { closeLightbox(); return; }
+      if (e.key === 'Tab' && lbClose) { e.preventDefault(); lbClose.focus(); }
+    });
+  }
+
+  // Interactive page controls (tabs, accordions, timelines, galleries, mailing list)
+  function initPageWidgets(root) {
+    root = root || document;
+
+    // 1. Lightbox triggers (.media-thumb)
+    root.querySelectorAll('.media-thumb[data-lightbox-src]').forEach(function (btn) {
+      if (btn.dataset.lbBound) return;
+      btn.dataset.lbBound = '1';
+      btn.addEventListener('click', function () {
+        openLightbox(btn.dataset.lightboxSrc, btn.dataset.lightboxAlt, btn.dataset.lightboxCaption || '');
+      });
+    });
+
+    // 2. Tabs (.nav-tabs + .tab-content)
+    root.querySelectorAll('.nav-tabs').forEach(function (nav) {
+      if (nav.dataset.tabsBound) return;
+      nav.dataset.tabsBound = '1';
+      nav.setAttribute('role', 'tablist');
+      var container = nav.closest('.tab-v1, .tab-v2') || nav.parentElement;
+      var links = Array.prototype.slice.call(nav.querySelectorAll('a[href^="#"]'));
+      if (!links.length) return;
+
+      function activate(targetId, moveFocus) {
+        links.forEach(function (a) {
+          var id = a.getAttribute('href').slice(1);
+          var li = a.parentElement;
+          var pane = container.querySelector('#' + CSS.escape(id)) || document.getElementById(id);
+          var isMatch = id === targetId;
+          if (li) li.classList.toggle('active', isMatch);
+          a.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          a.setAttribute('tabindex', isMatch ? '0' : '-1');
+          if (pane) pane.classList.toggle('active', isMatch);
+          if (isMatch && moveFocus) a.focus();
+        });
+      }
+
+      links.forEach(function (a, idx) {
+        var id = a.getAttribute('href').slice(1);
+        var tabId = a.id || ('tab-' + id);
+        a.id = tabId;
+        if (a.parentElement && a.parentElement.tagName === 'LI') {
+          a.parentElement.setAttribute('role', 'presentation');
+        }
+        a.setAttribute('role', 'tab');
+        a.setAttribute('aria-controls', id);
+        var pane = container.querySelector('#' + CSS.escape(id)) || document.getElementById(id);
+        if (pane) {
+          pane.setAttribute('role', 'tabpanel');
+          pane.setAttribute('aria-labelledby', tabId);
+        }
+        a.addEventListener('click', function (e) {
+          e.preventDefault();
+          activate(id, false);
+          if (history.replaceState) history.replaceState(null, '', '#' + id);
+        });
+        a.addEventListener('keydown', function (e) {
+          var nextIdx = null;
+          if (e.key === 'ArrowRight') nextIdx = (idx + 1) % links.length;
+          else if (e.key === 'ArrowLeft') nextIdx = (idx - 1 + links.length) % links.length;
+          else if (e.key === 'Home') nextIdx = 0;
+          else if (e.key === 'End') nextIdx = links.length - 1;
+          if (nextIdx !== null) {
+            e.preventDefault();
+            var nextId = links[nextIdx].getAttribute('href').slice(1);
+            activate(nextId, true);
+            if (history.replaceState) history.replaceState(null, '', '#' + nextId);
+          }
+        });
+      });
+
+      var hashId = location.hash ? location.hash.slice(1) : '';
+      var hasHash = hashId && links.some(function (a) { return a.getAttribute('href').slice(1) === hashId; });
+      if (hasHash) {
+        activate(hashId);
+      } else {
+        var activeLink = nav.querySelector('li.active a[href^="#"]') || links[0];
+        if (activeLink) activate(activeLink.getAttribute('href').slice(1));
+      }
+    });
+
+    // 3. Accordions ([data-toggle="collapse"])
+    root.querySelectorAll('[data-toggle="collapse"]').forEach(function (trigger) {
+      if (trigger.dataset.accBound) return;
+      trigger.dataset.accBound = '1';
+      trigger.addEventListener('click', function (e) {
+        e.preventDefault();
+        var href = trigger.getAttribute('href') || trigger.getAttribute('data-target');
+        if (!href || href.charAt(0) !== '#') return;
+        var target = document.getElementById(href.slice(1));
+        if (!target) return;
+        var isOpen = target.classList.toggle('in');
+        trigger.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+      });
+    });
+
+    // 4. Legacy TV episode timelines (.timelineFlat .item -> .item_open)
+    root.querySelectorAll('.timelineFlat .item').forEach(function (item) {
+      if (item.dataset.tlBound) return;
+      item.dataset.tlBound = '1';
+      var next = item.nextElementSibling;
+      if (!next || !next.classList.contains('item_open')) return;
+      var readMore = item.querySelector('.read_more');
+      if (readMore) {
+        readMore.setAttribute('role', 'button');
+        readMore.setAttribute('tabindex', '0');
+        var toggle = function () { next.classList.toggle('open'); };
+        readMore.addEventListener('click', toggle);
+        readMore.addEventListener('keydown', function (e) {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); toggle(); }
+        });
+      }
+    });
+
+    // 5. Kent State Mailing List archive viewer (#navigation a[data-id])
+    var mlNav = root.querySelector('#navigation.ml-nav');
+    if (mlNav && !mlNav.dataset.mlBound) {
+      mlNav.dataset.mlBound = '1';
+      var mlPane = root.querySelector('#mailing-list-content') || root.querySelector('.col-md-8');
+      if (mlPane) mlPane.setAttribute('aria-live', 'polite');
+      function loadMlLink(a) {
+        if (!a || !mlPane) return;
+        mlNav.querySelectorAll('a.active').forEach(function (x) {
+          x.classList.remove('active');
+          x.removeAttribute('aria-current');
+        });
+        a.classList.add('active');
+        a.setAttribute('aria-current', 'true');
+        var id = a.getAttribute('data-id');
+        mlPane.innerHTML = '<div class="panel"><p class="muted">Loading message #' + escHtml(id) + '...</p></div>';
+        fetch('/dist/asset/ml/' + encodeURIComponent(id) + '.json')
+          .then(function (r) { return r.json(); })
+          .then(function (msg) {
+            var subj = decodeEntities(msg.subject || a.textContent || '');
+            var auth = decodeEntities(msg.author || '');
+            var dt = decodeEntities(msg.message_date || '');
+            var body = decodeEntities(msg.body || '');
+            mlPane.innerHTML = '<article class="panel ml-message">' +
+              '<h2>' + escHtml(subj) + '</h2>' +
+              '<h3>' + escHtml(auth) + '</h3>' +
+              '<h4>' + escHtml(dt) + '</h4>' +
+              '<pre class="ml-body">' + escHtml(body) + '</pre></article>';
+          })
+          .catch(function () {
+            mlPane.innerHTML = '<div class="panel"><p class="muted">Unable to load message #' + escHtml(id) + '.</p></div>';
+          });
+      }
+      mlNav.addEventListener('click', function (e) {
+        var a = e.target.closest('a[data-id]');
+        if (!a) return;
+        e.preventDefault();
+        loadMlLink(a);
+      });
+      var tipEl = document.getElementById('ml-tooltip');
+      if (!tipEl) {
+        tipEl = document.createElement('div');
+        tipEl.id = 'ml-tooltip';
+        tipEl.className = 'ml-tooltip';
+        tipEl.setAttribute('role', 'tooltip');
+        tipEl.hidden = true;
+        document.body.appendChild(tipEl);
+      }
+      function showTip(a) {
+        var raw = a.getAttribute('data-title');
+        if (!raw) return;
+        var parts = raw.split(/<br\s*\/?>/i).map(function (s) { return escHtml(decodeEntities(s.trim())); });
+        tipEl.innerHTML = parts.join('<br>');
+        tipEl.hidden = false;
+        var rect = a.getBoundingClientRect();
+        var top = rect.top - tipEl.offsetHeight - 8;
+        if (top < 8) top = rect.bottom + 8;
+        var left = rect.left + (rect.width - tipEl.offsetWidth) / 2;
+        left = Math.max(8, Math.min(left, window.innerWidth - tipEl.offsetWidth - 8));
+        tipEl.style.top = top + 'px';
+        tipEl.style.left = left + 'px';
+      }
+      function hideTip() { tipEl.hidden = true; }
+      mlNav.addEventListener('mouseover', function (e) {
+        var a = e.target.closest('a[rel="tooltip"]');
+        if (a) showTip(a);
+      });
+      mlNav.addEventListener('mouseout', function (e) {
+        var a = e.target.closest('a[rel="tooltip"]');
+        if (a && !a.contains(e.relatedTarget)) hideTip();
+      });
+      mlNav.addEventListener('focusin', function (e) {
+        var a = e.target.closest('a[rel="tooltip"]');
+        if (a) showTip(a);
+      });
+      mlNav.addEventListener('focusout', hideTip);
+      var scrollParent = mlNav.closest('.scrollable');
+      if (scrollParent) scrollParent.addEventListener('scroll', hideTip);
+      window.addEventListener('scroll', hideTip, { passive: true });
+      var firstLink = mlNav.querySelector('a[data-id]');
+      if (firstLink) loadMlLink(firstLink);
+    }
+
+    // 6. Games platform sidebar filter (#games-side-nav + #games-grid)
+    var gamesNav = root.querySelector('#games-side-nav');
+    var gamesGrid = root.querySelector('#games-grid');
+    if (gamesNav && gamesGrid && !gamesNav.dataset.gamesBound) {
+      gamesNav.dataset.gamesBound = '1';
+      gamesNav.addEventListener('click', function (e) {
+        var btn = e.target.closest('.side-btn[data-sf]');
+        if (!btn) return;
+        gamesNav.querySelectorAll('.side-btn[data-sf]').forEach(function (b) {
+          var isActive = b === btn;
+          b.classList.toggle('active', isActive);
+          b.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+        });
+        var sf = btn.getAttribute('data-sf');
+        gamesGrid.querySelectorAll('.tile').forEach(function (tile) {
+          var show = sf === 'ALL' ||
+            (sf.indexOf('brand:') === 0 && tile.getAttribute('data-brand') === sf.slice(6)) ||
+            (sf.indexOf('sys:') === 0 && tile.getAttribute('data-sys') === sf.slice(4));
+          tile.style.display = show ? '' : 'none';
+        });
+        root.querySelectorAll('.games-sys-note').forEach(function (note) {
+          note.hidden = (note.getAttribute('data-note-for') !== sf);
+        });
+      });
+    }
+
+    // 7. Unified episode list search & 25-episode range switcher
+    root.querySelectorAll('[data-ep-list]').forEach(function (wrap) {
+      if (wrap.dataset.epBound) return;
+      wrap.dataset.epBound = '1';
+      var searchInput = wrap.querySelector('.ep-search');
+      var rangeBtns = wrap.querySelectorAll('.ep-range-btn');
+      var items = wrap.querySelectorAll('details.ep-acc');
+      var activeRange = '0';
+
+      function applyFilter() {
+        var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+        items.forEach(function (el) {
+          if (q) {
+            var hay = el.getAttribute('data-ep-search') || '';
+            el.hidden = hay.indexOf(q) === -1;
+          } else {
+            el.hidden = el.getAttribute('data-ep-page') !== activeRange;
+          }
+        });
+        rangeBtns.forEach(function (b) {
+          var isAct = !q && b.getAttribute('data-range') === activeRange;
+          b.classList.toggle('active', isAct);
+          b.setAttribute('aria-pressed', isAct ? 'true' : 'false');
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', applyFilter);
+      }
+      items.forEach(function (el) {
+        el.addEventListener('toggle', function () {
+          if (!el.open) return;
+          var closedAbove = false;
+          items.forEach(function (other) {
+            if (other !== el && other.open) {
+              if (other.compareDocumentPosition(el) & Node.DOCUMENT_POSITION_FOLLOWING) {
+                closedAbove = true;
+              }
+              other.open = false;
+            }
+          });
+          if (closedAbove) {
+            var rect = el.getBoundingClientRect();
+            if (rect.top < 76) {
+              window.scrollBy({ top: rect.top - 84, behavior: 'smooth' });
+            }
+          }
+        });
+      });
+      rangeBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          activeRange = btn.getAttribute('data-range') || '0';
+          if (searchInput && searchInput.value) searchInput.value = '';
+          applyFilter();
+          var firstInRange = null;
+          items.forEach(function (el) {
+            if (!el.hidden && !firstInRange) {
+              firstInRange = el;
+              el.open = true;
+            } else {
+              el.open = false;
+            }
+          });
+        });
+      });
+    });
+
+    // 8. Infinite homepage archive carousel (AVRC 3x-set loop)
+    var track = root.querySelector('#archive-carousel');
+    if (track && !track.dataset.carouselBound) {
+      track.dataset.carouselBound = '1';
+      var prev = root.querySelector('#carousel-prev');
+      var next = root.querySelector('#carousel-next');
+      var cards = Array.prototype.slice.call(track.children);
+      for (var ci = cards.length - 1; ci > 0; ci--) {
+        var cj = Math.floor(Math.random() * (ci + 1));
+        var ctmp = cards[ci]; cards[ci] = cards[cj]; cards[cj] = ctmp;
+      }
+      var originals = cards.slice(0, Math.min(18, cards.length));
+      var n = originals.length;
+      if (n > 0) {
+        track.innerHTML = '';
+        function makeClone(el) {
+          var c = el.cloneNode(true);
+          c.setAttribute('aria-hidden', 'true');
+          c.querySelectorAll('a').forEach(function (a) { a.setAttribute('tabindex', '-1'); });
+          return c;
+        }
+        originals.forEach(function (c) { track.appendChild(makeClone(c)); });
+        originals.forEach(function (c) { track.appendChild(c); });
+        originals.forEach(function (c) { track.appendChild(makeClone(c)); });
+
+        function measureCarousel() {
+          if (track.children.length >= n * 2 + 1) {
+            var firstReal = track.children[n];
+            var firstRight = track.children[n * 2];
+            var w = firstRight.offsetLeft - firstReal.offsetLeft;
+            if (w > 0) {
+              track._setWidth = w;
+              track.style.scrollBehavior = 'auto';
+              track.scrollLeft = firstReal.offsetLeft;
+              track.style.scrollBehavior = '';
+            }
+          }
+        }
+        requestAnimationFrame(measureCarousel);
+
+        function normalizeCarousel() {
+          var w = track._setWidth;
+          if (!w) return;
+          if (track.scrollLeft < w * 0.5) {
+            track.style.scrollBehavior = 'auto';
+            track.scrollLeft += w;
+            track.style.scrollBehavior = '';
+          } else if (track.scrollLeft >= w * 1.5) {
+            track.style.scrollBehavior = 'auto';
+            track.scrollLeft -= w;
+            track.style.scrollBehavior = '';
+          }
+        }
+
+        var settleTimer;
+        track.addEventListener('scroll', function () {
+          clearTimeout(settleTimer);
+          settleTimer = setTimeout(normalizeCarousel, 140);
+        }, { passive: true });
+
+        function scrollByDir(dir) {
+          normalizeCarousel();
+          var step = Math.max(280, Math.floor(track.clientWidth * 0.85));
+          track.scrollBy({ left: dir * step, behavior: 'smooth' });
+        }
+        if (prev) prev.addEventListener('click', function () { scrollByDir(-1); });
+        if (next) next.addEventListener('click', function () { scrollByDir(1); });
+      }
+    }
+
+    // 9. Homepage YouTube playlist switcher
+    root.querySelectorAll('[data-yt-switcher]').forEach(function (sw) {
+      if (sw.dataset.ytBound) return;
+      sw.dataset.ytBound = '1';
+      var frame = sw.querySelector('[data-yt-frame]');
+      var heading = sw.querySelector('[data-yt-heading]');
+      var extLink = sw.querySelector('[data-yt-ext]');
+      sw.addEventListener('click', function (e) {
+        var btn = e.target.closest('button[data-yt-id]');
+        if (!btn || !frame) return;
+        var id = btn.getAttribute('data-yt-id');
+        var vid = btn.getAttribute('data-yt-vid');
+        var vids = btn.getAttribute('data-yt-vids');
+        var title = btn.getAttribute('data-yt-title') || 'Playlist';
+        sw.querySelectorAll('button[data-yt-id]').forEach(function (b) {
+          b.classList.toggle('active', b === btn);
+          if (b === btn) b.setAttribute('aria-current', 'true');
+          else b.removeAttribute('aria-current');
+        });
+        frame.src = (vid && vids)
+          ? 'https://www.youtube.com/embed/' + encodeURIComponent(vid) + '?playlist=' + encodeURIComponent(vids)
+          : 'https://www.youtube.com/embed/videoseries?list=' + encodeURIComponent(id);
+        frame.title = title + ' — Lupin III Encyclopedia YouTube Playlist';
+        if (heading) heading.textContent = title;
+        if (extLink) extLink.href = 'https://www.youtube.com/playlist?list=' + encodeURIComponent(id);
+      });
+    });
+  }
+
+  initPageWidgets(document);
+
+  // Soft internal navigation to prevent Firefox white flash between dark pages
+  function syncNav(pathname) {
+    document.querySelectorAll('.main-nav a').forEach(function (a) {
+      var href = new URL(a.href).pathname;
+      var active = href === '/' ? pathname === '/' : pathname.indexOf(href) === 0;
+      a.classList.toggle('active', active);
+      if (active) a.setAttribute('aria-current', 'page');
+      else a.removeAttribute('aria-current');
+    });
+  }
+
+  function softNav(url, push) {
+    fetch(url).then(function (r) {
+      if (!r.ok) throw new Error(r.status);
+      return r.text();
+    }).then(function (html) {
+      var doc = new DOMParser().parseFromString(html, 'text/html');
+      var newMain = doc.querySelector('main.container');
+      var curMain = document.querySelector('main.container');
+      if (!newMain || !curMain) { location.href = url; return; }
+      curMain.innerHTML = newMain.innerHTML;
+      document.title = doc.title;
+      var newHeroTitle = doc.querySelector('.hero-site-title');
+      var curHeroTitle = document.querySelector('.hero-site-title');
+      if (newHeroTitle && curHeroTitle && newHeroTitle.tagName !== curHeroTitle.tagName) {
+        curHeroTitle.replaceWith(document.importNode(newHeroTitle, true));
+      }
+      if (push) history.pushState({}, '', url);
+      syncNav(new URL(url, location.origin).pathname);
+      window.scrollTo(0, 0);
+      if (box) box.classList.remove('open');
+      newMain.querySelectorAll('script').forEach(function (oldScript) {
+        var s = document.createElement('script');
+        s.textContent = oldScript.textContent;
+        curMain.appendChild(s);
+      });
+      initPageWidgets(curMain);
+      curMain.focus({ preventScroll: true });
+    }).catch(function () { location.href = url; });
+  }
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest('a[href]');
+    if (!a || a.target || a.hasAttribute('download')) return;
+    var u;
+    try { u = new URL(a.href); } catch (_) { return; }
+    if (u.origin !== location.origin) return;
+    if (u.pathname.indexOf('/avrc') === 0 || u.pathname.indexOf('/lt8') === 0) return;
+    if (/\.(pdf|jpe?g|png|gif|webp|json|xml)$/i.test(u.pathname)) return;
+    if (u.pathname === location.pathname && u.hash) return;
+    e.preventDefault();
+    softNav(u.href, true);
+  });
+
+  window.addEventListener('popstate', function () {
+    softNav(location.href, false);
+  });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,83 @@
+{{- $key := .Get 0 -}}
+{{- $data := index hugo.Data.episodes $key -}}
+{{- if $data -}}
+{{- $eps := $data.episodes -}}
+{{- $total := len $eps -}}
+{{- $useRanges := gt $total 30 -}}
+{{- $pageSize := 25 -}}
+{{- if not $useRanges -}}{{- $pageSize = $total -}}{{- end -}}
+<div class="ep-list-wrap" data-ep-list data-page-size="{{ $pageSize }}">
+  {{- with $data.note -}}
+  <div class="archive-callout">{{ . }}</div>
+  {{- end -}}
+
+  <div class="ep-controls">
+    <input class="ep-search" type="search" placeholder="Filter episodes by #, title, or plot..." aria-label="Filter episodes" />
+    {{- if $useRanges -}}
+    <div class="ep-range-bar" role="group" aria-label="Episode range">
+      {{- $pages := math.Ceil (div (float $total) (float $pageSize)) | int -}}
+      {{- range $i := seq 0 (sub $pages 1) -}}
+        {{- $start := add (mul $i $pageSize) 1 -}}
+        {{- $end := mul (add $i 1) $pageSize -}}
+        {{- if gt $end $total -}}{{- $end = $total -}}{{- end -}}
+        <button type="button" class="ep-range-btn{{ if eq $i 0 }} active{{ end }}" data-range="{{ $i }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $start }}–{{ $end }}</button>
+      {{- end -}}
+    </div>
+    {{- end -}}
+  </div>
+
+  <div class="ep-acc-list">
+    {{- range $idx, $ep := $eps -}}
+    {{- $pageIdx := div $idx $pageSize -}}
+    {{- $searchText := printf "%d %s %s %s" $ep.num $ep.title ($ep.jp_title | default "") (delimit ($ep.paragraphs | default slice) " ") | lower -}}
+    <details class="ep-acc" data-ep-page="{{ $pageIdx }}" data-ep-search="{{ $searchText }}"{{ if eq $idx 0 }} open{{ end }}{{ if gt $pageIdx 0 }} hidden{{ end }}>
+      <summary class="ep-acc-head{{ if not $ep.image }} no-thumb{{ end }}">
+        {{- with $ep.image -}}
+        <img class="ep-acc-thumb" src="{{ . }}" alt="" loading="lazy" />
+        {{- end -}}
+        <div class="ep-acc-titles">
+          <div class="ep-acc-title">
+            <span class="ep-badge">Ep {{ $ep.num }}</span>
+            <span>{{ $ep.title }}</span>
+          </div>
+          {{- with $ep.jp_title -}}
+          <div class="ep-acc-jp">{{ . }}</div>
+          {{- end -}}
+        </div>
+        {{- with $ep.date -}}
+        <span class="cart-tag cart-tag-inline ep-acc-date">{{ . }}</span>
+        {{- end -}}
+        <span class="ep-acc-chev" aria-hidden="true">▸</span>
+      </summary>
+      <div class="ep-acc-body{{ if not $ep.image }} no-thumb{{ end }}">
+        {{- with $ep.image -}}
+        <img class="ep-acc-img" src="{{ . }}" alt="Episode {{ $ep.num }}: {{ $ep.title }}" loading="lazy" />
+        {{- end -}}
+        <div class="ep-acc-content">
+          {{- range $ep.paragraphs -}}
+            <p>{{ . }}</p>
+          {{- end -}}
+          {{- with $ep.meta -}}
+          <dl class="game-infobox-meta album-meta-table ep-meta-table">
+            {{- range . -}}
+            <div class="game-infobox-row">
+              <dt>{{ .label }}</dt>
+              <dd>{{ .value }}</dd>
+            </div>
+            {{- end -}}
+          </dl>
+          {{- end -}}
+          {{- with $ep.links -}}
+          <div class="ep-pill-row">
+            {{- range . -}}
+            <a class="pill ep-ext-pill" href="{{ .url }}" target="_blank" rel="noreferrer noopener">{{ .label }}</a>
+            {{- end -}}
+          </div>
+          {{- end -}}
+        </div>
+      </div>
+    </details>
+    {{- end -}}
+  </div>
+</div>
+{{- end -}}

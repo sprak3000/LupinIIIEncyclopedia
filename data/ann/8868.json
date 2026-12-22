@@ -1,0 +1,292 @@
+{
+  "id": 8868,
+  "name": "Lupin the 3rd: Green vs Red",
+  "cast": [
+    {
+      "role": "Oyaji",
+      "person": "Kenichi Ogata",
+      "person_id": "284"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsène Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Yukiko",
+      "person": "Aya Hirano",
+      "person_id": "6581"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Yasuo",
+      "person": "Jin Katagiri",
+      "person_id": "97113"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Shigeyuki Miya",
+          "person_id": "17245"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Toshimichi Ōkawa",
+          "person_id": "28604"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Shigeyuki Miya",
+          "person_id": "17245"
+        }
+      ]
+    },
+    {
+      "task": "Episode Director",
+      "people": [
+        {
+          "person": "Shigeyuki Miya",
+          "person_id": "17245"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Takayo Nishimura",
+          "person_id": "61884"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Seiko Akashi",
+          "person_id": "13818"
+        }
+      ]
+    },
+    {
+      "task": "Art",
+      "people": [
+        {
+          "person": "Kazuhiko Suzuki",
+          "person_id": "5827"
+        },
+        {
+          "person": "Norihiro Yoshikawa",
+          "person_id": "23371"
+        },
+        {
+          "person": "Sumiko Aihara",
+          "person_id": "24863"
+        },
+        {
+          "person": "Kuniharu Arai",
+          "person_id": "24864"
+        },
+        {
+          "person": "Yuka Kawamoto",
+          "person_id": "35692"
+        },
+        {
+          "person": "Takimi Echizen",
+          "person_id": "41276"
+        },
+        {
+          "person": "Yumi Matsumiya",
+          "person_id": "41722"
+        },
+        {
+          "person": "Kimiko Kubo",
+          "person_id": "41723"
+        },
+        {
+          "person": "Tsuyoshi Fukumoto",
+          "person_id": "45147"
+        },
+        {
+          "person": "Toshiko Abe",
+          "person_id": "45148"
+        },
+        {
+          "person": "Rina Fujiwara",
+          "person_id": "47100"
+        },
+        {
+          "person": "Shinji Kawai",
+          "person_id": "48642"
+        },
+        {
+          "person": "Kazuhiko Munakata",
+          "person_id": "53839"
+        },
+        {
+          "person": "Tetsuhiro Shimizu",
+          "person_id": "57154"
+        },
+        {
+          "person": "Nobuaki Mihara",
+          "person_id": "75971"
+        },
+        {
+          "person": "Sachiko Kigasawa",
+          "person_id": "81265"
+        },
+        {
+          "person": "Ryōko Miya",
+          "person_id": "81268"
+        },
+        {
+          "person": "Hiroya Hashimoto",
+          "person_id": "83603"
+        },
+        {
+          "person": "Kaori Miki",
+          "person_id": "83610"
+        },
+        {
+          "person": "Junji Ozeki",
+          "person_id": "87767"
+        },
+        {
+          "person": "Takashi Nakamura",
+          "person_id": "107731"
+        },
+        {
+          "person": "Ryōko Miya",
+          "person_id": "113019"
+        },
+        {
+          "person": "Takahiro Kida",
+          "person_id": "291449"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Takayo Nishimura",
+          "person_id": "61884"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Manabu Nakatake",
+          "person_id": "17268"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Yoshio Mizumura",
+          "person_id": "12404"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Satoshi Katō",
+          "person_id": "16074"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Yoshikazu Miyagawa",
+          "person_id": "48643"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasuo Ueda",
+          "person_id": "25255"
+        },
+        {
+          "person": "Yū Kiyozono",
+          "person_id": "30812"
+        },
+        {
+          "person": "Hiroyuki Ueno",
+          "person_id": "76821"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+---
+title: "Lupin III '95 Outtakes & TV Special Theme Collection"
+url: "/music/lupin-iii-95-outtakes-tv-special-theme-collection/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-iii-95-outtakes-tv-special-theme-collection.jpg"
+year: "1996"
+weight: 5
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84285"
+  - label: "Release Date"
+    value: "1996 March 01"
+  - label: "Price"
+    value: "2854¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Theme from Lupin III '89"
+  - "Kutabare Nostradamus Outtakes"
+  - "Endless Twilight ~ Last Pearl"
+  - "He's Gone"
+  - "Chasing the Endless Dream"
+  - "Golden Game"
+  - "Destiny Love"
+  - "Can't Escape the Memory"
+  - "Dream of Being Good"
+  - "Harimao no Zaiho o oe Outtakes"
+  - "Continuation of Dream"
+---

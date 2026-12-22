@@ -1,0 +1,128 @@
+{
+  "id": 22089,
+  "name": "Lupin the IIIrd: Fujiko Mine's Lie",
+  "cast": [
+    {
+      "role": "Gene",
+      "person": "Tomoe Hanba",
+      "person_id": "1555"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Codfrey",
+      "person": "Yasuyoshi Hara",
+      "person_id": "5606"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Bincam",
+      "person": "Mamoru Miyano",
+      "person_id": "10397"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Takeshi Koike",
+          "person_id": "7344"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "166892"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Takeshi Koike",
+          "person_id": "7344"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Takeshi Koike",
+          "person_id": "7344"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "James Shimoji",
+          "person_id": "91051"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Takeshi Koike",
+          "person_id": "7344"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Takeshi Koike",
+          "person_id": "7344"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Jirō Tazawa",
+          "person_id": "18050"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yū Kiyozono",
+          "person_id": "30812"
+        }
+      ]
+    }
+  ]
+}

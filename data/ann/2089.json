@@ -1,0 +1,190 @@
+{
+  "id": 2089,
+  "name": "Lupin III: Missed by a Dollar",
+  "cast": [
+    {
+      "role": "Alexei Nabikov",
+      "person": "Jōji Nakata",
+      "person_id": "1030"
+    },
+    {
+      "role": "Sandi Fishburne",
+      "person": "Rica Matsumoto",
+      "person_id": "1172"
+    },
+    {
+      "role": "Cynthia F. Kremov",
+      "person": "Mami Koyama",
+      "person_id": "1249"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Sandie",
+      "person": "Lileth",
+      "person_id": "53788"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Hideki Tonokatsu",
+          "person_id": "3478"
+        }
+      ]
+    },
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hideki Tonokatsu",
+          "person_id": "3478"
+        },
+        {
+          "person": "Atsushi Yano",
+          "person_id": "5858"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hideki Tonokatsu",
+          "person_id": "3478"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Atsushi Yano",
+          "person_id": "5858"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Ryō Tanaka",
+          "person_id": "7506"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Takashi Miyano",
+          "person_id": "15448"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Toshimitsu Kobayashi",
+          "person_id": "5028"
+        },
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        },
+        {
+          "person": "Yoshihiro Ōsugi",
+          "person_id": "25680"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hisao Shirai",
+          "person_id": "226"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        },
+        {
+          "person": "Hiroshi Yamashita",
+          "person_id": "11637"
+        }
+      ]
+    }
+  ]
+}

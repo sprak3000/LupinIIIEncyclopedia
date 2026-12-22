@@ -1,0 +1,55 @@
+{{ define "main" }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ "/" | relURL }}">Home</a>
+  {{- range .Ancestors.Reverse -}}
+    {{- if not .IsHome -}}
+      <span aria-hidden="true">/</span>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- end -}}
+  {{- end -}}
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ .Title }}</span>
+</nav>
+
+<div class="page-header">
+  <h1>{{ .Title }}</h1>
+</div>
+
+<div class="game-wiki-layout">
+  <div class="game-wiki-main">
+    <div class="dossier-content game-notes-panel">
+      {{ .Content }}
+    </div>
+  </div>
+
+  <aside class="game-infobox" aria-label="Anime details">
+    {{- with .Params.image -}}
+    <div class="game-infobox-cover">
+      <img src="{{ . }}" alt="{{ $.Title }}" />
+    </div>
+    {{- end -}}
+
+    {{- with .Params.infobox -}}
+    <dl class="game-infobox-meta">
+      {{- range . -}}
+      <div class="game-infobox-row">
+        <dt>{{ .label }}</dt>
+        <dd>{{ .value }}</dd>
+      </div>
+      {{- end -}}
+    </dl>
+    {{- end -}}
+
+    {{- with .Params.soundtracks -}}
+    {{- $count := len . -}}
+    <div class="infobox-links">
+      {{- range . -}}
+      <a class="pill ep-ext-pill" href="{{ .url }}">
+        {{- if eq $count 1 -}}Soundtrack{{- else -}}{{ .title }}{{- end -}}
+      </a>
+      {{- end -}}
+    </div>
+    {{- end -}}
+  </aside>
+</div>
+{{ end }}

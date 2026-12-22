@@ -1,0 +1,154 @@
+{{ define "main" }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ "/" | relURL }}">Home</a>
+  {{- range .Ancestors.Reverse -}}
+    {{- if not .IsHome -}}
+      <span aria-hidden="true">/</span>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- end -}}
+  {{- end -}}
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ .Title }}</span>
+</nav>
+
+{{- if eq .RelPermalink "/live-action/" -}}
+{{- $laPages := where .Site.RegularPages "Params.live_action" true -}}
+<div class="page-header">
+  <div class="page-header-row">
+    <h1>{{ .Title }}</h1>
+    <span class="cart-tag cart-tag-inline">{{ len $laPages }} Entries</span>
+  </div>
+  {{- with .Description -}}<p class="lead">{{ . }}</p>{{- end -}}
+</div>
+<div class="gallery-grid">
+  {{- range $laPages.ByWeight -}}
+    {{ partial "tile.html" . }}
+  {{- end -}}
+</div>
+
+{{- else if eq .RelPermalink "/anime/" -}}
+{{- $allAnime := .RegularPagesRecursive -}}
+{{- $groups := slice
+  (dict "key" "pilot-film" "label" "Pilot Film" "url" "/anime/pilot-film/")
+  (dict "key" "tv-series" "label" "TV Series" "url" "/anime/tv-series/")
+  (dict "key" "theatrical-films" "label" "Theatrical Films" "url" "/anime/theatrical-films/")
+  (dict "key" "tv-specials" "label" "TV Specials" "url" "/anime/tv-specials/")
+  (dict "key" "ova" "label" "Original Video Animation (OVA)" "url" "/anime/original-video-animation/")
+  (dict "key" "non-lupin" "label" "Non-Lupin Monkey Punch Works" "url" "/anime/non-lupin/")
+-}}
+<div class="page-header">
+  <div class="page-header-row">
+    <h1>{{ .Title }}</h1>
+    <span class="cart-tag cart-tag-inline">{{ len $allAnime }} Entries</span>
+  </div>
+  {{- with .Description -}}<p class="lead">{{ . }}</p>{{- end -}}
+</div>
+
+<div class="pill-strip" id="anime-filter-bar" role="group" aria-label="Jump to anime category">
+  {{- range $groups -}}
+    {{- $items := where $allAnime "Params.anime_group" .key -}}
+    {{- if gt (len $items) 0 -}}
+      <a class="pill" href="#group-{{ .key }}">{{ .label }} ({{ len $items }})</a>
+    {{- end -}}
+  {{- end -}}
+</div>
+
+{{- range $groups -}}
+  {{- $items := (where $allAnime "Params.anime_group" .key).ByWeight -}}
+  {{- if gt (len $items) 0 -}}
+    <section id="group-{{ .key }}">
+      <div class="section-heading">
+        <h2>{{ .label }}</h2>
+        {{- if ne .key "pilot-film" -}}
+          <a href="{{ .url }}">Timeline &amp; overview &rarr;</a>
+        {{- end -}}
+      </div>
+      <div class="gallery-grid">
+        {{- range $items -}}
+          {{ partial "tile.html" . }}
+        {{- end -}}
+      </div>
+    </section>
+  {{- end -}}
+{{- end -}}
+
+{{- else if eq .RelPermalink "/profile/" -}}
+<div class="page-header">
+  <h1>{{ .Title }}</h1>
+</div>
+<div class="gallery-grid profile-grid">
+  {{- range .RegularPages.ByWeight -}}
+  {{- $item := . -}}
+  <a class="tile" href="{{ .RelPermalink }}">
+    <div class="tile-media profile-media">
+      {{- with .Params.image -}}
+        <img src="{{ . }}" alt="" loading="lazy" />
+      {{- end -}}
+    </div>
+    <div class="tile-body">
+      <div class="tile-title">{{ .Title }}</div>
+    </div>
+  </a>
+  {{- end -}}
+</div>
+
+{{- else if eq .RelPermalink "/random-loot/" -}}
+<div class="page-header">
+  <h1>{{ .Title }}</h1>
+</div>
+<div class="gallery-grid">
+  {{- range .Pages.ByWeight -}}
+  {{- $item := . -}}
+  <a class="tile" href="{{ .RelPermalink }}">
+    <div class="tile-media">
+      {{- with .Params.image -}}
+        <img class="cover" src="{{ . }}" alt="" loading="lazy" />
+      {{- else -}}
+        <span class="tile-placeholder">{{ $item.Title }}</span>
+      {{- end -}}
+    </div>
+    <div class="tile-body">
+      <div class="tile-title">{{ .Title }}</div>
+    </div>
+  </a>
+  {{- end -}}
+</div>
+
+{{- else if eq .RelPermalink "/random-loot/newsletter/" -}}
+<div class="page-header">
+  <h1>{{ .Title }}</h1>
+</div>
+<div class="dossier-content">
+  {{ .Content }}
+</div>
+
+{{- else -}}
+<div class="page-header">
+  <div class="page-header-row">
+    <h1>{{ .Title }}</h1>
+    {{- if gt (len .RegularPagesRecursive) 0 -}}
+      <span class="cart-tag cart-tag-inline">{{ len .RegularPagesRecursive }} {{ if eq (len .RegularPagesRecursive) 1 }}Entry{{ else }}Entries{{ end }}</span>
+    {{- end -}}
+  </div>
+  {{- with .Description -}}<p class="lead">{{ . }}</p>{{- end -}}
+</div>
+
+{{- if .Content -}}
+<div class="dossier-content">
+  {{ .Content }}
+</div>
+{{- else if gt (len .RegularPagesRecursive) 0 -}}
+<div class="gallery-grid">
+  {{- range .RegularPagesRecursive.ByWeight -}}
+    {{ partial "tile.html" . }}
+  {{- end -}}
+</div>
+{{- else if gt (len .Pages) 0 -}}
+<div class="gallery-grid">
+  {{- range .Pages.ByWeight -}}
+    {{ partial "tile.html" . }}
+  {{- end -}}
+</div>
+{{- end -}}
+{{- end -}}
+{{ end }}

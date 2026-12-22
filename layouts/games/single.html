@@ -1,0 +1,46 @@
+{{ define "main" }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ "/" | relURL }}">Home</a>
+  <span aria-hidden="true">/</span>
+  <a href="{{ "/games/" | relURL }}">Games</a>
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ .Title }}</span>
+</nav>
+
+<div class="page-header">
+  <h1>{{ .Title }}</h1>
+</div>
+
+<div class="game-wiki-layout">
+  <div class="game-wiki-main">
+    {{- if strings.TrimSpace .Content -}}
+    <div class="dossier-content game-notes-panel">
+      {{ .Content }}
+    </div>
+    {{- end -}}
+  </div>
+
+  <aside class="game-infobox" aria-label="Game details">
+    {{- with .Params.image -}}
+    <div class="game-infobox-cover">
+      <img src="{{ . }}" alt="{{ $.Title }}" />
+    </div>
+    {{- end -}}
+
+    <dl class="game-infobox-meta">
+      {{- with .Params.system -}}
+      <div class="game-infobox-row">
+        <dt>System</dt>
+        <dd>{{ . }}</dd>
+      </div>
+      {{- end -}}
+      {{- range .Params.game_meta -}}
+      <div class="game-infobox-row">
+        <dt>{{ .label }}</dt>
+        <dd>{{ .value }}</dd>
+      </div>
+      {{- end -}}
+    </dl>
+  </aside>
+</div>
+{{ end }}

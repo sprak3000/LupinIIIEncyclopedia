@@ -1,0 +1,284 @@
+{
+  "id": 14828,
+  "name": "Lupin the 3rd: The Secret Page of Marco Polo!",
+  "cast": [
+    {
+      "role": "Bernardo Vilar",
+      "person": "Kōji Ishii",
+      "person_id": "664"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "1009"
+    },
+    {
+      "role": "Theo Argento",
+      "person": "Tadashi Nakamura",
+      "person_id": "1035"
+    },
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Musashibō Benkei XXII",
+      "person": "Ichirō Nagai",
+      "person_id": "1529"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Hiromi",
+      "person": "Romi Park",
+      "person_id": "5108"
+    },
+    {
+      "role": "Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Bāo Lóng",
+      "person": "Tadashi Miyazawa",
+      "person_id": "14826"
+    },
+    {
+      "role": "Claudio Berardi",
+      "person": "Hiroshi Tsuchida",
+      "person_id": "17695"
+    },
+    {
+      "role": "Lisa Argento",
+      "person": "Marina Inoue",
+      "person_id": "20999"
+    },
+    {
+      "role": "Rumi",
+      "person": "Yuka Terasaki",
+      "person_id": "40048"
+    },
+    {
+      "role": "Ami",
+      "person": "Sora Tokui",
+      "person_id": "94469"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Katsurō Hidaka",
+          "person_id": "114061"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        },
+        {
+          "person": "Yasuichirō Yamamoto",
+          "person_id": "10898"
+        },
+        {
+          "person": "Masaki Ōzora",
+          "person_id": "82674"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Hajime Kamegaki",
+          "person_id": "656"
+        },
+        {
+          "person": "Susumu Nishizawa",
+          "person_id": "7756"
+        },
+        {
+          "person": "Yasuichirō Yamamoto",
+          "person_id": "10898"
+        },
+        {
+          "person": "Katsumi Minoguchi",
+          "person_id": "13407"
+        },
+        {
+          "person": "Fumio Maezono",
+          "person_id": "79316"
+        },
+        {
+          "person": "Sanpei Yamada",
+          "person_id": "115500"
+        },
+        {
+          "person": "Aki Nakamura",
+          "person_id": "230616"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Masaru Satō",
+          "person_id": "24"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Masatomo Sudō",
+          "person_id": "10902"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yasushi Tanizawa",
+          "person_id": "2691"
+        },
+        {
+          "person": "Osamu Nabeshima",
+          "person_id": "4648"
+        },
+        {
+          "person": "Wataru Abe",
+          "person_id": "5828"
+        },
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        },
+        {
+          "person": "Rie Nakajima",
+          "person_id": "9095"
+        },
+        {
+          "person": "Shinichi Yoshikawa",
+          "person_id": "11662"
+        },
+        {
+          "person": "Yoshiharu Shimizu",
+          "person_id": "14429"
+        },
+        {
+          "person": "Takahisa Ichikawa",
+          "person_id": "17489"
+        },
+        {
+          "person": "Jōji Yanase",
+          "person_id": "31453"
+        },
+        {
+          "person": "Toshiomi Iizumi",
+          "person_id": "35320"
+        },
+        {
+          "person": "Takashi Kumazen",
+          "person_id": "37170"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Tatsuo Noguchi",
+          "person_id": "59677"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Satoshi Kojima",
+          "person_id": "20396"
+        },
+        {
+          "person": "Naoki Iwasa",
+          "person_id": "104555"
+        }
+      ]
+    }
+  ]
+}
