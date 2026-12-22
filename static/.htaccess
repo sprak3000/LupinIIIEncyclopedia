@@ -220,7 +220,6 @@ RewriteRule ^anime/ova/return_of_the_magician/?$ /anime/original-video-animation
 RewriteRule ^anime/ova/return_of_the_magician/dvd/?$ /anime/original-video-animation/return-of-the-magician/ [R=301,L,NC]
 RewriteRule ^anime/ova/green_vs_red/?$ /anime/original-video-animation/green-vs-red/ [R=301,L,NC]
 RewriteRule ^anime/lupin_viii/?$ /anime/tv-series/lupin-viii/ [R=301,L,NC]
-RewriteRule ^anime/?$ /anime/tv-series/first/ [R=301,L,NC]
 RewriteRule ^anime/first\-tv\-series//?$ /anime/tv-series/first/ [R=301,L,NC]
 RewriteRule ^anime/first_series/?$ /anime/tv-series/first/ [R=301,L,NC]
 RewriteRule ^anime/first_series/dvd/?$ /anime/tv-series/first/ [R=301,L,NC]
