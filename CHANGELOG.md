@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 4.0.1 - 2026 December 22
+
+### Enhancements
+
+- Polishing up some external links. Removing old ones; adding new ones.
+
 ## 4.0.0 - 2026 December 22
 
 ### Enhancements

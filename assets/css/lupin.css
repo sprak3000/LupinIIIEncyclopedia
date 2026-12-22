@@ -1924,7 +1924,9 @@ input:focus-visible {
 .ep-range-bar {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 6px;
+  margin-bottom: 14px;
 }
 
 .ep-range-btn {
@@ -2084,6 +2086,13 @@ details.ep-acc[open] .ep-acc-chev {
 .ep-ext-pill:hover {
   background: rgba(16, 185, 129, 0.24);
   color: #a7f3d0;
+}
+
+.ep-watch-btn {
+  margin-left: auto;
+  padding: 7px 14px;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 @media (max-width: 760px) {

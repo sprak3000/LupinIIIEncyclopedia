@@ -13,18 +13,21 @@
 
   <div class="ep-controls">
     <input class="ep-search" type="search" placeholder="Filter episodes by #, title, or plot..." aria-label="Filter episodes" />
-    {{- if $useRanges -}}
-    <div class="ep-range-bar" role="group" aria-label="Episode range">
-      {{- $pages := math.Ceil (div (float $total) (float $pageSize)) | int -}}
-      {{- range $i := seq 0 (sub $pages 1) -}}
-        {{- $start := add (mul $i $pageSize) 1 -}}
-        {{- $end := mul (add $i 1) $pageSize -}}
-        {{- if gt $end $total -}}{{- $end = $total -}}{{- end -}}
-        <button type="button" class="ep-range-btn{{ if eq $i 0 }} active{{ end }}" data-range="{{ $i }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $start }}–{{ $end }}</button>
-      {{- end -}}
-    </div>
+    {{- with $data.watch_url -}}
+    <a class="pill ep-ext-pill ep-watch-btn" href="{{ . }}" target="_blank" rel="noreferrer noopener">Watch Now</a>
     {{- end -}}
   </div>
+  {{- if $useRanges -}}
+  <div class="ep-range-bar" role="group" aria-label="Episode range">
+    {{- $pages := math.Ceil (div (float $total) (float $pageSize)) | int -}}
+    {{- range $i := seq 0 (sub $pages 1) -}}
+    {{- $start := add (mul $i $pageSize) 1 -}}
+    {{- $end := mul (add $i 1) $pageSize -}}
+    {{- if gt $end $total -}}{{- $end = $total -}}{{- end -}}
+    <button type="button" class="ep-range-btn{{ if eq $i 0 }} active{{ end }}" data-range="{{ $i }}" aria-pressed="{{ if eq $i 0 }}true{{ else }}false{{ end }}">{{ $start }}–{{ $end }}</button>
+    {{- end -}}
+  </div>
+  {{- end -}}
 
   <div class="ep-acc-list">
     {{- range $idx, $ep := $eps -}}
