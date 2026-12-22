@@ -1,0 +1,31 @@
+---
+title: "Lupin the Third Otakara Henkyaku Daisakusen !! \"LUPIN TROIS par Yuji Ohno et Kahimi Karie !!!\""
+url: "/music/lupin-the-third-otakara-henkyaku-daisakusen-lupin-trois-par-yuji-ohno-et-kahimi-karie/"
+section_group: "music"
+image: "/dist/asset/img/anime/tv-specials/operation-return-the-treasure/soundtrack/lupin-the-third-otakara-henkyaku-daisakusen-lupin-trois-par-yuji-ohno-et-kahimi-karie.jpg"
+year: "2003"
+weight: 38
+related_anime_title: "Operation: Return the Treasure!!"
+related_anime_url: "/anime/tv-specials/operation-return-the-treasure/"
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84794"
+  - label: "Release Date"
+    value: "2003 August 21"
+  - label: "Price"
+    value: "2000¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Theme from Lupin III '78 <2002 version>"
+  - "le soleil d'or"
+  - "milchkaffee /TV size"
+  - "schatz! /TV size"
+  - "penisola /TV size"
+  - "bersaglio rosso /TV size"
+  - "le soleil d'or /TV size"
+---

@@ -1,0 +1,237 @@
+{
+  "id": 22121,
+  "name": "Lupin III: Goodbye Partner",
+  "cast": [
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Arsène Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "5728"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Norman",
+      "person": "Tsuyoshi Koyama",
+      "person_id": "20355"
+    },
+    {
+      "role": "Roy Forest",
+      "person": "Junichi Suwabe",
+      "person_id": "48696"
+    },
+    {
+      "role": "Alisa Cartwright",
+      "person": "Minako Kotobuki",
+      "person_id": "65512"
+    },
+    {
+      "role": "Kato",
+      "person": "Yōji Ueda",
+      "person_id": "131376"
+    },
+    {
+      "role": "Emilka",
+      "person": "Risa Uchida",
+      "person_id": "150833"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Jun Kawagoe",
+          "person_id": "4570"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Takehiko Hata",
+          "person_id": "67359"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Jun Kawagoe",
+          "person_id": "4570"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Jirō Fujimoto",
+          "person_id": "8926"
+        },
+        {
+          "person": "Masahiro Mukai",
+          "person_id": "75018"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hirotaka Marufuji",
+          "person_id": "46536"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Beom Seon Lee",
+          "person_id": "91932"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Hirotaka Marufuji",
+          "person_id": "46536"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Narumi Kakinouchi",
+          "person_id": "464"
+        },
+        {
+          "person": "Masahito Yamashita",
+          "person_id": "4343"
+        },
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Sadahiko Sakamaki",
+          "person_id": "9240"
+        },
+        {
+          "person": "Koji Yamakawa",
+          "person_id": "13450"
+        },
+        {
+          "person": "Takuya Tani",
+          "person_id": "63443"
+        },
+        {
+          "person": "Yōko Kadokura",
+          "person_id": "93716"
+        }
+      ]
+    },
+    {
+      "task": "Art design",
+      "people": [
+        {
+          "person": "Seiki Tamura",
+          "person_id": "1824"
+        },
+        {
+          "person": "Ayami Hidaka",
+          "person_id": "100800"
+        },
+        {
+          "person": "Kōji Maruyama",
+          "person_id": "109774"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Cgi Director",
+      "people": [
+        {
+          "person": "Nobumasa Hoshino",
+          "person_id": "113857"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Jirō Tazawa",
+          "person_id": "18050"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Kōji Nozaki",
+          "person_id": "84897"
+        },
+        {
+          "person": "Hiroyuki Inage",
+          "person_id": "125225"
+        },
+        {
+          "person": "Masaki Shiode",
+          "person_id": "148468"
+        }
+      ]
+    }
+  ]
+}

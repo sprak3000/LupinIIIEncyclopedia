@@ -1,0 +1,308 @@
+{
+  "id": 18469,
+  "name": "Lupin III Italian Game",
+  "cast": [
+    {
+      "role": "Inspector Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "1009"
+    },
+    {
+      "role": "Salo",
+      "person": "Unshō Ishizuka",
+      "person_id": "1178"
+    },
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Gaspare Balsamo",
+      "person": "Bin Shimada",
+      "person_id": "1501"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Robson Zuccoli",
+      "person": "Jin Yamanoi",
+      "person_id": "2377"
+    },
+    {
+      "role": "Arsène Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Nyx",
+      "person": "Shunsuke Sakuya",
+      "person_id": "16479"
+    },
+    {
+      "role": "Masked Count",
+      "person": "Kenjirō Tsuda",
+      "person_id": "39751"
+    },
+    {
+      "role": "Sergio Caldone",
+      "person": "Atsushi Miyauchi",
+      "person_id": "58757"
+    },
+    {
+      "role": "Pietro Panini",
+      "person": "Mitsuaki Kanuka",
+      "person_id": "72708"
+    },
+    {
+      "role": "Rebecca Rossellini",
+      "person": "Yukiyo Fujii",
+      "person_id": "87791"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        }
+      ]
+    },
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "101926"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        },
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        },
+        {
+          "person": "Kōji Morimoto",
+          "person_id": "2773"
+        },
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Yūichirō Yano",
+          "person_id": "449"
+        },
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        },
+        {
+          "person": "Kōji Morimoto",
+          "person_id": "2773"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        },
+        {
+          "person": "Keiko Oyamada",
+          "person_id": "6649"
+        },
+        {
+          "person": "Yoshitaka Nagaoka",
+          "person_id": "10168"
+        },
+        {
+          "person": "Yasumi Mikamoto",
+          "person_id": "10375"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hisao Yokobori",
+          "person_id": "22604"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yasuhiro Yamako",
+          "person_id": "46070"
+        }
+      ]
+    },
+    {
+      "task": "Art",
+      "people": [
+        {
+          "person": "Natsue Muramoto",
+          "person_id": "108944"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Teiichi Takiguchi",
+          "person_id": "6646"
+        },
+        {
+          "person": "Yukari Kobayashi",
+          "person_id": "8406"
+        },
+        {
+          "person": "Hiroaki Noguchi",
+          "person_id": "9094"
+        },
+        {
+          "person": "Sadahiko Sakamaki",
+          "person_id": "9240"
+        },
+        {
+          "person": "Koji Yamakawa",
+          "person_id": "13450"
+        },
+        {
+          "person": "Kōichi Suenaga",
+          "person_id": "22603"
+        },
+        {
+          "person": "Hisao Yokobori",
+          "person_id": "22604"
+        },
+        {
+          "person": "Yumiko Shirai",
+          "person_id": "47547"
+        },
+        {
+          "person": "Yūya Takahashi",
+          "person_id": "72184"
+        },
+        {
+          "person": "Yoshie Anzai",
+          "person_id": "80835"
+        },
+        {
+          "person": "Daisuke Sakō",
+          "person_id": "83948"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Cgi Director",
+      "people": [
+        {
+          "person": "Kazuhiro Tamura",
+          "person_id": "40447"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Jirō Tazawa",
+          "person_id": "18050"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yū Kiyozono",
+          "person_id": "30812"
+        },
+        {
+          "person": "Eri Sano",
+          "person_id": "44625"
+        },
+        {
+          "person": "Shunsuke Nara",
+          "person_id": "122061"
+        },
+        {
+          "person": "Hiroyuki Inage",
+          "person_id": "125225"
+        },
+        {
+          "person": "Masaki Shiode",
+          "person_id": "148468"
+        },
+        {
+          "person": "Shinya Suzuki",
+          "person_id": "228018"
+        }
+      ]
+    }
+  ]
+}

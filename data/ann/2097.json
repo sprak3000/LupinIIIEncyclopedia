@@ -1,0 +1,162 @@
+{
+  "id": 2097,
+  "name": "Lupin III: Secret Files",
+  "cast": [
+    {
+      "role": "Goemon Ishikawa XIII (pilot 1)",
+      "person": "Osamu Kobayashi",
+      "person_id": "642"
+    },
+    {
+      "role": "Lupin III",
+      "person": "Nachi Nozawa",
+      "person_id": "1446"
+    },
+    {
+      "role": "Jigen Daisuke (pilot 1)",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Jigen Daisuke (pilot 2)",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Chikao Ōtsuka",
+      "person_id": "2171"
+    },
+    {
+      "role": "Narrator (pilot 1)",
+      "person": "Nobuo Tanaka",
+      "person_id": "2390"
+    },
+    {
+      "role": "Narrator (pilot 2)",
+      "person": "Nobuo Tanaka",
+      "person_id": "2390"
+    },
+    {
+      "role": "Kogoro Akechi",
+      "person": "Hitoshi Takagi",
+      "person_id": "3107"
+    },
+    {
+      "role": "Fujiko Mine (pilot 1)",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Fujiko Mine (pilot 2)",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III (pilot 2)",
+      "person": "Taichirō Hirokawa",
+      "person_id": "5576"
+    },
+    {
+      "role": "Kogoro Akechi",
+      "person": "Kōichi Kitamura",
+      "person_id": "6566"
+    },
+    {
+      "role": "Inspector Zenigata (pilot 2)",
+      "person": "Shinsuke Chikaishi",
+      "person_id": "7782"
+    },
+    {
+      "role": "Goemon Ishikawa XIII (pilot 2)",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Masaaki Ōsumi",
+          "person_id": "10588"
+        }
+      ]
+    },
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Gisaburō Sugii",
+          "person_id": "3328"
+        },
+        {
+          "person": "Osamu Kobayashi",
+          "person_id": "106092"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Norio Maeda",
+          "person_id": "11254"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        },
+        {
+          "person": "Tsutomu Shibayama",
+          "person_id": "7245"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        },
+        {
+          "person": "Tsutomu Shibayama",
+          "person_id": "7245"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{{- $raw := strings.TrimSpace (printf "%v" .) -}}
+{{- if $raw -}}
+  {{- $months := dict "january" "Jan" "jan" "Jan" "february" "Feb" "feb" "Feb" "march" "Mar" "mar" "Mar" "april" "Apr" "apr" "Apr" "may" "May" "june" "Jun" "jun" "Jun" "july" "Jul" "jul" "Jul" "august" "Aug" "aug" "Aug" "september" "Sep" "sep" "Sep" "sept" "Sep" "october" "Oct" "oct" "Oct" "november" "Nov" "nov" "Nov" "december" "Dec" "dec" "Dec" -}}
+  {{- $m := findRESubmatch `^([A-Za-z]+)\.?\s+(\d{1,2}),?\s+(\d{4})$` $raw 1 -}}
+  {{- if $m -}}
+    {{- $p := index $m 0 -}}
+    {{- printf "%s %s %02d" (index $p 3) (index $months (lower (index $p 1)) | default (index $p 1)) (int (index $p 2)) -}}
+  {{- else -}}
+    {{- $m2 := findRESubmatch `^(\d{4})-(\d{2})-(\d{2})$` $raw 1 -}}
+    {{- if $m2 -}}
+      {{- (time.AsTime $raw).Format "2006 Jan 02" -}}
+    {{- else -}}
+      {{- $raw -}}
+    {{- end -}}
+  {{- end -}}
+{{- end -}}

@@ -1,0 +1,146 @@
+{
+  "id": 8944,
+  "name": "Siamese - First Mission",
+  "cast": [
+    {
+      "role": "Jun",
+      "person": "Megumi Hayashibara",
+      "person_id": "391"
+    },
+    {
+      "role": "Deputy Director Awataguchi",
+      "person": "Nobuo Tobita",
+      "person_id": "666"
+    },
+    {
+      "role": "Ippei",
+      "person": "Toshiyuki Morikawa",
+      "person_id": "692"
+    },
+    {
+      "role": "Shunsuke Kaido",
+      "person": "Daisuke Gōri",
+      "person_id": "871"
+    },
+    {
+      "role": "Jirō",
+      "person": "Kenyū Horiuchi",
+      "person_id": "1177"
+    },
+    {
+      "role": "Naomi",
+      "person": "Mami Koyama",
+      "person_id": "1249"
+    },
+    {
+      "role": "Tomoaki Isurugi",
+      "person": "Shūichi Ikeda",
+      "person_id": "2136"
+    },
+    {
+      "role": "Miyuki",
+      "person": "Nao Kisugi",
+      "person_id": "68359"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Masahiro Hosoda",
+          "person_id": "13655"
+        }
+      ]
+    },
+    {
+      "task": "Scenario",
+      "people": [
+        {
+          "person": "Hiroshi Ōnogi",
+          "person_id": "402"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Masahiro Hosoda",
+          "person_id": "13655"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Fujimaru Yoshino",
+          "person_id": "27841"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Shingo Araki",
+          "person_id": "1637"
+        },
+        {
+          "person": "Michi Himeno",
+          "person_id": "10395"
+        },
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Noriyoshi Matsuura",
+          "person_id": "4430"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Takashi Azuhata",
+          "person_id": "331"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Junichi Matsushita",
+          "person_id": "40097"
+        }
+      ]
+    }
+  ]
+}

@@ -1,44 +1,139 @@
 # Lupin III Encyclopedia Web Site
 
-This is the source code for the Lupin III Encyclopedia web site [www.lupinencyclopedia.com](http://www.lupinencyclopedia.com).
-You can fork it, install it on your own server, and have a nearly complete (see notes below) version of the site to alter
-as you see fit. Do be kind and at least acknowledge this original source, if you do host your own version.
+This is the source code for the [Lupin III Encyclopedia](https://www.lupinencyclopedia.com/). You can fork it, build it
+with [Hugo](https://gohugo.io/), and host a complete reproduction of the site (no paid themes, jQuery plugins, or PHP
+server required). If you do host your own version, please acknowledge this repository as the original source.
 
-## What is Required
+> **Note:** The `/avrc/` directory on `lupinencyclopedia.com` hosts a separate site
+> ([Anime Video Game Resource Center](https://github.com/sprak3000/AnimeVideoGameResourceCenter)) and is not managed by
+> this repository.
 
-You must install the site on server using PHP 7.
+## Getting Started
 
-## What You Do NOT Get
+### Prerequisites
 
-While most of the site is built on open source software, there are two main components that are paid pieces of software.
-I use the [Unify](https://wrapbootstrap.com/theme/unify-responsive-website-template-WB0412697) theme for the site HTML
-and CSS. Unify is based off of [Bootstrap](http://getbootstrap.com/); you should be able to plug any Bootstrap based
-theme into your fork, alter the paths to CSS, and have it look decent.
+Install [Hugo](https://gohugo.io/installation/) (v0.158.0+ recommended; built and verified with v0.172.4). For example, on
+macOS with Homebrew:
 
-I also use [Content Timeline](http://www.shindiristudio.com/plugins/html-plugins/content-timeline-jq/) jQuery
-plugin for rendering the timelines seen on the anime pages, etc. There is likely no equivalent plugin that you could
-drop in its place. If you do not wish to invest in the plugin, you will need to rework the sections that use it.
+```bash
+brew install hugo
+```
 
-## What You DO Get
+Python 3 is only needed if you want to refresh the static Anime News Network (ANN) cast/staff snapshots via
+`scripts/fetch-ann.py`.
 
-You get... everything else! All the content, images, etc. I have curated over the years. This is an exact replica of
-the site content as it appears on [www.lupinencyclopedia.com](http://www.lupinencyclopedia.com).
+### Clone and Preview Locally
 
-## Installation
+```bash
+git clone https://github.com/sprak3000/LupinIIIEncyclopedia.git
+cd LupinIIIEncyclopedia
+hugo server
+```
 
-   ```bash
-   $ git clone git@github.com:sprak3000/LupinIIIEncyclopedia.git
-   $ composer install
-   ```
+Open `http://localhost:1313/` in your browser. Hugo automatically reloads the page whenever you edit content, data files,
+templates, or CSS.
 
-## Documentation
+### Build and Deploy
+
+```bash
+hugo --gc --minify
+```
+
+Hugo writes the complete static site into `public/`. Upload the contents of `public/` to the web root of
+`www.lupinencyclopedia.com`, leaving the separate `/avrc/` directory untouched. Legacy URLs are preserved via 301
+redirects in `static/.htaccess` (copied to `public/.htaccess` automatically during the build).
+
+## Repository Layout
+
+- `hugo.toml` — Site configuration (`baseURL`, JSON search output, Markdown + HTML content allowlist).
+- `content/anime/` — Anime entries (`pilot-film.html`, `tv-series/`, `theatrical-films/`, `tv-specials/`,
+  `original-video-animation/`, `non-lupin/`).
+- `content/live-action/` — Live-action films and TV series.
+- `content/manga/` — Manga series pages (`manga-view.html` sidebar layout).
+- `content/games/` — Video game entries organized by brand/platform.
+- `content/music/` — Soundtracks, singles, and albums (including anime OSTs cross-linked from anime infoboxes).
+- `content/profile/` — Creator and character profiles (Monkey Punch, Maurice Leblanc, Lupin gang).
+- `content/random-loot/` — Newsletters, Kent State Mailing List archive, and miscellaneous features.
+- `data/ann/` — Static JSON snapshots of Anime News Network cast/staff credits.
+- `data/episodes/` — Structured JSON episode guides rendered by `{{< episode-list >}}`.
+- `static/dist/asset/` — Covers, screenshots, galleries, audio, and mailing-list JSON files.
+- `static/.htaccess` — Apache 301 redirects from legacy routes.
+- `assets/css/lupin.css` — Site stylesheet (inlined & minified by Hugo's asset pipeline).
+- `layouts/` — Custom Hugo templates, partials, shortcodes (`episode-list`, `media-gallery`, `ann-credits`), and
+  `index.json` (backing the topbar live search).
+- `scripts/fetch-ann.py` — Fetches/refreshes static ANN cast & staff JSON snapshots in `data/ann/`.
+
+## Adding and Updating Content
+
+### Add or Update an Anime / Live-Action Entry
+
+1. Place artwork in `static/dist/asset/img/`.
+2. Create or edit an `.html` (or `.md`) file under `content/anime/<group>/<slug>.html` or `content/live-action/<slug>.html`:
+
+```yaml
+---
+title: "Lupin the Third: Example Caper"
+url: "/anime/theatrical-films/example-caper/"
+anime_group: "theatrical-films"
+category_label: "Theatrical Film"
+jacket: "green"              # optional: green, red, pink, blue
+year: "1979"
+image: "/dist/asset/img/anime/film/example.jpg"
+weight: 1979
+soundtracks:                 # optional: renders Soundtrack pill(s) in the right-hand infobox
+  - title: "Example OST"
+    url: "/music/example-ost/"
+infobox:
+  poster: "/dist/asset/img/anime/film/example.jpg"
+  rows:
+    - label: "Release Date"
+      value: "1979 Dec 15"
+    - label: "Runtime"
+      value: "100 min"
+---
+```
+
+Use the built-in shortcodes inside tab panes where needed:
+
+- **Image gallery with lightbox**: `{{< media-gallery >}}` (with gallery items or image paths).
+- **Episode guide accordion**: `{{< episode-list "first" >}}` (reads `data/episodes/first.json`).
+- **ANN cast/staff credits**: `{{< ann-credits "127" >}}` (reads `data/ann/127.json`).
+
+### Update an Episode Guide
+
+Edit the corresponding JSON file in `data/episodes/<series>.json` (each episode supports `num`, `title`, `jp_title`,
+`air_date`, `image`, `paragraphs`, `release_dates`, `staff`, and `links` for Watch Now / Review pills). Series with more
+than 30 episodes automatically get 25-episode range buttons.
+
+### Add a Game
+
+Create `content/games/<brand>/<system>/<slug>.html` with `brand`, `system`, `year`, `image`, `weight`, and `infobox:`
+front matter. Platform notes shown at the top of filtered `/games/` views live in `content/games/_index.md` under
+`system_notes:`.
+
+### Add a Music Album or Soundtrack
+
+Create `content/music/<slug>.md` with `title`, `year`, `image`, `infobox:` rows, `tracks:`, and an optional
+`anime_link:` (`title` + `url`) to cross-link back to its anime page.
+
+### Refresh ANN Cast & Staff Snapshots
+
+```bash
+python3 scripts/fetch-ann.py
+```
+
+This updates the static JSON files under `data/ann/` so production builds never depend on live external API requests.
+
+### Update Homepage YouTube Playlists
+
+Edit the `$playlists` slice in `layouts/index.html`.
+
+## Documentation & Contributing
 
 All additional documentation can be found in the [doc](https://github.com/sprak3000/LupinIIIEncyclopedia/tree/master/doc)
 folder.
 
-## Contributing
-
-* [Getting Started](https://github.com/sprak3000/git@github.com:sprak3000/LupinIIIEncyclopedia.git/blob/master/doc/CONTRIBUTING.md)
-* [Bug Reports](https://github.com/sprak3000/git@github.com:sprak3000/LupinIIIEncyclopedia.git/blob/master/doc/CONTRIBUTING.md#bug-reports)
-* [Feature Requests](https://github.com/sprak3000/git@github.com:sprak3000/LupinIIIEncyclopedia.git/blob/master/doc/CONTRIBUTING.md#feature-requests)
-* [Pull Requests](https://github.com/sprak3000/git@github.com:sprak3000/LupinIIIEncyclopedia.git/blob/master/doc/CONTRIBUTING.md#pull-requests)
+- [Getting Started](https://github.com/sprak3000/LupinIIIEncyclopedia/blob/master/doc/CONTRIBUTING.md)
+- [Bug Reports](https://github.com/sprak3000/LupinIIIEncyclopedia/blob/master/doc/CONTRIBUTING.md#bug-reports)
+- [Feature Requests](https://github.com/sprak3000/LupinIIIEncyclopedia/blob/master/doc/CONTRIBUTING.md#feature-requests)
+- [Pull Requests](https://github.com/sprak3000/LupinIIIEncyclopedia/blob/master/doc/CONTRIBUTING.md#pull-requests)

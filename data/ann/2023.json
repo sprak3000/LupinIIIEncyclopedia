@@ -1,0 +1,193 @@
+{
+  "id": 2023,
+  "name": "Lupin III: Return of Pycal",
+  "cast": [
+    {
+      "role": "Pycal",
+      "person": "Nachi Nozawa",
+      "person_id": "1446"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Mamoru Hamatsu",
+          "person_id": "8096"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Ryou Katsuragi",
+          "person_id": "9422"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Mamoru Hamatsu",
+          "person_id": "8096"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Mamoru Hamatsu",
+          "person_id": "8096"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Takashi Miyano",
+          "person_id": "15448"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Satoshi Katō",
+          "person_id": "16074"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Satoshi Ohtsubo",
+          "person_id": "30809"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Umeo Ito",
+          "person_id": "15637"
+        },
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "22788"
+        },
+        {
+          "person": "Takashi Tanatsugu",
+          "person_id": "83776"
+        },
+        {
+          "person": "Kin'ya Yokoegawa",
+          "person_id": "83777"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Mitsuru Ōshima",
+          "person_id": "196"
+        },
+        {
+          "person": "Keiko Konori",
+          "person_id": "30904"
+        },
+        {
+          "person": "Kenji Mizunuma",
+          "person_id": "64510"
+        }
+      ]
+    }
+  ]
+}

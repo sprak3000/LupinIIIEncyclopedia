@@ -1,0 +1,18 @@
+baseURL = "https://www.lupinencyclopedia.com/"
+locale = "en-us"
+title = "Lupin III Encyclopedia"
+enableRobotsTXT = true
+
+[outputs]
+  home = ["HTML", "JSON"]
+
+[security]
+  allowContent = ['^text/markdown$', '^text/html$']
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+
+[params]
+  subtitle = "An archive of Lupin III anime, manga, video games, and fandom history"

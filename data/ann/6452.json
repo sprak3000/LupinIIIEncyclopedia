@@ -1,0 +1,243 @@
+{
+  "id": 6452,
+  "name": "Musashi",
+  "cast": [
+    {
+      "role": "Yumehime",
+      "person": "Chie Nakamura",
+      "person_id": "793"
+    },
+    {
+      "role": "Musashi Miyamoto",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Danjō",
+      "person": "Jin Yamanoi",
+      "person_id": "2377"
+    },
+    {
+      "role": "Yasha",
+      "person": "Rei Igarashi",
+      "person_id": "3588"
+    },
+    {
+      "role": "Kojirō Sasaki",
+      "person": "Takahiro Sakurai",
+      "person_id": "5039"
+    },
+    {
+      "role": "Rōnin",
+      "person": "Jin Horikawa",
+      "person_id": "8674"
+    },
+    {
+      "role": "Dabinoji",
+      "person": "Kōsei Hirota",
+      "person_id": "8859"
+    },
+    {
+      "role": "Desperado",
+      "person": "Mayumi Yanagisawa",
+      "person_id": "11036"
+    },
+    {
+      "role": "Takuan Sōhō",
+      "person": "Sōichirō Tanaka",
+      "person_id": "14391"
+    },
+    {
+      "role": "Ninja-tarō",
+      "person": "Yū Kobayashi",
+      "person_id": "16095"
+    },
+    {
+      "role": "Sasuke",
+      "person": "Yū Kobayashi",
+      "person_id": "16095"
+    },
+    {
+      "role": "Kaguya",
+      "person": "Shiho Kawaragi",
+      "person_id": "25260"
+    },
+    {
+      "role": "Ryōgen",
+      "person": "Shirō Saitō",
+      "person_id": "30331"
+    },
+    {
+      "role": "Yukimura Sanada",
+      "person": "Sayaka Kinoshita",
+      "person_id": "48298"
+    },
+    {
+      "role": "Denshichirō Yoshioka",
+      "person": "Susumu Akagi",
+      "person_id": "50232"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Yūki Kinoshita",
+          "person_id": "13904"
+        }
+      ]
+    },
+    {
+      "task": "Series Composition",
+      "people": [
+        {
+          "person": "Naoyuki Sakai",
+          "person_id": "10154"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Naoyuki Sakai",
+          "person_id": "10154"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hiroshi Fukutomi",
+          "person_id": "2181"
+        },
+        {
+          "person": "Tomoharu Katsumata",
+          "person_id": "8979"
+        },
+        {
+          "person": "Yūki Kinoshita",
+          "person_id": "13904"
+        },
+        {
+          "person": "Hideo Watanabe",
+          "person_id": "146737"
+        }
+      ]
+    },
+    {
+      "task": "Episode Director",
+      "people": [
+        {
+          "person": "Yūki Kinoshita",
+          "person_id": "13904"
+        },
+        {
+          "person": "Minoru Akitsu",
+          "person_id": "38207"
+        },
+        {
+          "person": "Wataru Jindaiji",
+          "person_id": "146733"
+        },
+        {
+          "person": "Hiroshi Kunitachi",
+          "person_id": "171673"
+        },
+        {
+          "person": "Hideo Kunitachi",
+          "person_id": "171674"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Atsushi Koike",
+          "person_id": "112526"
+        },
+        {
+          "person": "Yoshinori Sugimoto",
+          "person_id": "146732"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Masami Suda",
+          "person_id": "2445"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Hideto Nakahara",
+          "person_id": "4377"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yūki Kinoshita",
+          "person_id": "13904"
+        },
+        {
+          "person": "Nam-Yeol Baek",
+          "person_id": "85076"
+        },
+        {
+          "person": "Chi Geon Kang",
+          "person_id": "94168"
+        },
+        {
+          "person": "Long Chen",
+          "person_id": "116984"
+        },
+        {
+          "person": "Wei Wen Dong",
+          "person_id": "171675"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Hajime Takakuwa",
+          "person_id": "12967"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Kunji Nakamura",
+          "person_id": "10157"
+        },
+        {
+          "person": "Atsunori Shinagawa",
+          "person_id": "75847"
+        }
+      ]
+    }
+  ]
+}

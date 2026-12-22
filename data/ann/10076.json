@@ -1,0 +1,182 @@
+{
+  "id": 10076,
+  "name": "Lupin III: Sweet Lost Night",
+  "cast": [
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsène Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Tetsuro Amino",
+          "person_id": "961"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Toshimichi Ōkawa",
+          "person_id": "28604"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Tetsuro Amino",
+          "person_id": "961"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yukiko Iijima",
+          "person_id": "12072"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Fujio Suzuki",
+          "person_id": "15631"
+        },
+        {
+          "person": "Masahiko Yoda",
+          "person_id": "17056"
+        },
+        {
+          "person": "Mitsuru Sōma",
+          "person_id": "22429"
+        },
+        {
+          "person": "Mitsuru Nasukawa",
+          "person_id": "27998"
+        },
+        {
+          "person": "Jōji Yanase",
+          "person_id": "31453"
+        }
+      ]
+    },
+    {
+      "task": "Art design",
+      "people": [
+        {
+          "person": "Hideyasu Shimamura",
+          "person_id": "9958"
+        },
+        {
+          "person": "Goichi Iwahata",
+          "person_id": "13901"
+        },
+        {
+          "person": "Tadanao Tsuji",
+          "person_id": "21701"
+        },
+        {
+          "person": "Mitsuko Ogawa",
+          "person_id": "91980"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Tatsuo Noguchi",
+          "person_id": "59677"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        }
+      ]
+    }
+  ]
+}

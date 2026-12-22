@@ -1,0 +1,196 @@
+{
+  "id": 2727,
+  "name": "Lupin III: Episode 0 'First Contact'",
+  "cast": [
+    {
+      "role": "Brad",
+      "person": "Jūrōta Kosugi",
+      "person_id": "849"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Elenor",
+      "person": "Romi Park",
+      "person_id": "5108"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Galvez",
+      "person": "Shūichirō Moriyama",
+      "person_id": "6938"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Shade",
+      "person": "Shunsuke Sakuno",
+      "person_id": "16053"
+    },
+    {
+      "role": "Shade",
+      "person": "Shunsuke Sakuya",
+      "person_id": "16479"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Minoru Ōhara",
+          "person_id": "11986"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Shoji Yonemura",
+          "person_id": "8134"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Minoru Ōhara",
+          "person_id": "11986"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Takashi Miyano",
+          "person_id": "15448"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Shigeyuki Miya",
+          "person_id": "17245"
+        },
+        {
+          "person": "Kōji Kataoka",
+          "person_id": "34018"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Eiji Ishimoto",
+          "person_id": "30907"
+        }
+      ]
+    },
+    {
+      "task": "3D Director",
+      "people": [
+        {
+          "person": "Hiroaki Matsuura",
+          "person_id": "16454"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Satoshi Katō",
+          "person_id": "16074"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Keiko Konori",
+          "person_id": "30904"
+        },
+        {
+          "person": "Hiromichi Oishi",
+          "person_id": "30905"
+        },
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "30906"
+        }
+      ]
+    }
+  ]
+}

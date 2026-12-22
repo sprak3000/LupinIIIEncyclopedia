@@ -1,0 +1,33 @@
+---
+title: "Isn't It More Lupintic?"
+url: "/music/isn-t-it-more-lupintic/"
+section_group: "music"
+image: "/dist/asset/img/music/isnt-it-more-lupintic.jpg"
+year: "2000"
+weight: 18
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84703"
+  - label: "Release Date"
+    value: "2000 July 21"
+  - label: "Price"
+    value: "2500¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji (all tracks)"
+tracks:
+  - "Theme From Lupin III (More Lupintic Version)"
+  - "Angel Dance (More Lupintic Version)"
+  - "Across The Wind"
+  - "Lonesome City Breeze"
+  - "Sweet On You"
+  - "Saudades Do Rio (More Lupintic Version)"
+  - "Isn't It More Lupintic?"
+  - "Midnight Cruise (More Lupintic Version)"
+  - "Cool Wave"
+  - "Manhattan Serenade"
+  - "Life's a Flame"
+---

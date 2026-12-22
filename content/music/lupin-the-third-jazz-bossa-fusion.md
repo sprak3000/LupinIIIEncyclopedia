@@ -1,0 +1,31 @@
+---
+title: "Lupin the Third Jazz Bossa & Fusion"
+url: "/music/lupin-the-third-jazz-bossa-fusion/"
+section_group: "music"
+image: "/dist/asset/img/music/lupin-the-third-jazz-bossa-fusion.jpg"
+year: "2002"
+weight: 34
+album_meta:
+  - label: "Company"
+    value: "Vap"
+  - label: "Catalog #"
+    value: "VPCG-84764"
+  - label: "Release Date"
+    value: "2002 July 24"
+  - label: "Price"
+    value: "2500¥"
+  - label: "# of Discs"
+    value: "1"
+  - label: "Artist(s)"
+    value: "Ohno Yuji & Friends (all tracks)"
+tracks:
+  - "Lupin the Third (A tarde cai)"
+  - "Lonely for the Road"
+  - "Magnum Dance"
+  - "Stolen Moments (Flor espacial)"
+  - "Love in Sao Paulo"
+  - "Manhattan Joke"
+  - "Just Fall in Love"
+  - "Memory of Smile (Pequena luz)"
+  - "Urban Shadow"
+---

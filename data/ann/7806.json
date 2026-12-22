@@ -1,0 +1,169 @@
+{
+  "id": 7806,
+  "name": "Scoopers",
+  "cast": [
+    {
+      "role": "Dr. Capa",
+      "person": "Kenichi Ogata",
+      "person_id": "284"
+    },
+    {
+      "role": "Giles",
+      "person": "Kenichi Ogata",
+      "person_id": "284"
+    },
+    {
+      "role": "Caine",
+      "person": "Kenyū Horiuchi",
+      "person_id": "1007"
+    },
+    {
+      "role": "Beat",
+      "person": "Shinya Ōtaki",
+      "person_id": "1008"
+    },
+    {
+      "role": "Baudelaire",
+      "person": "Yuzuru Fujimoto",
+      "person_id": "1473"
+    },
+    {
+      "role": "Mr. X",
+      "person": "Shigezō Sasaoka",
+      "person_id": "2325"
+    },
+    {
+      "role": "Dr. Cameron",
+      "person": "Kei Tomiyama",
+      "person_id": "2378"
+    },
+    {
+      "role": "Cameron's Assistant",
+      "person": "Kumiko Takizawa",
+      "person_id": "2388"
+    },
+    {
+      "role": "Yōko",
+      "person": "Mayuki Ōhashi",
+      "person_id": "63957"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Jun Hirabayashi",
+          "person_id": "21127"
+        },
+        {
+          "person": "Hideo Watanabe",
+          "person_id": "146737"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Masakazu Amiya",
+          "person_id": "23122"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Kunihisa Sugishima",
+          "person_id": "10002"
+        },
+        {
+          "person": "Masateru Ōishi",
+          "person_id": "162258"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Yūji Asada",
+          "person_id": "10189"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yasuo Kosugi",
+          "person_id": "58408"
+        }
+      ]
+    },
+    {
+      "task": "Original story",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Satoshi Matsudaira",
+          "person_id": "20531"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hirohide Shikishima",
+          "person_id": "11721"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Katsumi Ōta",
+          "person_id": "62320"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Nobuyuki Sugaya",
+          "person_id": "10149"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Katsuhisa Tomita",
+          "person_id": "286643"
+        }
+      ]
+    }
+  ]
+}

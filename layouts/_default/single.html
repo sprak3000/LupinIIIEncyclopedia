@@ -1,0 +1,35 @@
+{{ define "main" }}
+<nav class="breadcrumbs" aria-label="Breadcrumb">
+  <a href="{{ "/" | relURL }}">Home</a>
+  {{- range .Ancestors.Reverse -}}
+    {{- if not .IsHome -}}
+      <span aria-hidden="true">/</span>
+      <a href="{{ .RelPermalink }}">{{ .Title }}</a>
+    {{- end -}}
+  {{- end -}}
+  <span aria-hidden="true">/</span>
+  <span aria-current="page">{{ .Title }}</span>
+</nav>
+
+<div class="page-header">
+  <div class="page-header-row">
+    <h1>{{ .Title }}</h1>
+    <div class="header-badges">
+      {{- with .Params.jacket -}}
+        <span class="jacket-pill jacket-{{ . }}">{{ . | title }} Jacket</span>
+      {{- end -}}
+      {{- with .Params.category_label -}}
+        <span class="cart-tag cart-tag-inline">{{ . }}</span>
+      {{- end -}}
+      {{- with .Params.year -}}
+        <span class="year-badge">{{ . }}</span>
+      {{- end -}}
+    </div>
+  </div>
+  {{- with .Description -}}<p class="lead">{{ . }}</p>{{- end -}}
+</div>
+
+<article class="dossier-content">
+  {{ .Content }}
+</article>
+{{ end }}

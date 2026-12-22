@@ -1,0 +1,218 @@
+{
+  "id": 23004,
+  "name": "Lupin III: Prison of the Past",
+  "cast": [
+    {
+      "role": "Lorensa",
+      "person": "Houko Kuwashima",
+      "person_id": "281"
+    },
+    {
+      "role": "Finnegan",
+      "person": "Hiroaki Hirata",
+      "person_id": "917"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Kouichi Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "5728"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Gorou Yatagarasu",
+      "person": "Nobunaga Shimazaki",
+      "person_id": "86706"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hatsuki Tsuji",
+          "person_id": "12531"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Shatner Nishida",
+          "person_id": "170114"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hatsuki Tsuji",
+          "person_id": "12531"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Eiji Suganuma",
+          "person_id": "10173"
+        },
+        {
+          "person": "Keiya Saitō",
+          "person_id": "84166"
+        },
+        {
+          "person": "Hiroyuki Oshima",
+          "person_id": "88989"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hirotaka Marufuji",
+          "person_id": "46536"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Beom Seon Lee",
+          "person_id": "91932"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Hirotaka Marufuji",
+          "person_id": "46536"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        },
+        {
+          "person": "Rie Nakajima",
+          "person_id": "9095"
+        },
+        {
+          "person": "Koji Yamakawa",
+          "person_id": "13450"
+        },
+        {
+          "person": "Yōko Kadokura",
+          "person_id": "93716"
+        },
+        {
+          "person": "Kōji Watanabe",
+          "person_id": "287250"
+        }
+      ]
+    },
+    {
+      "task": "Art design",
+      "people": [
+        {
+          "person": "Tomoko Zama",
+          "person_id": "93464"
+        },
+        {
+          "person": "Yuki Ishida",
+          "person_id": "98353"
+        },
+        {
+          "person": "Takayuki Suzuki",
+          "person_id": "149302"
+        },
+        {
+          "person": "Kenji Fukuda",
+          "person_id": "149928"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Jirō Tazawa",
+          "person_id": "18050"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Kōji Nozaki",
+          "person_id": "84897"
+        },
+        {
+          "person": "Hiroyuki Inage",
+          "person_id": "125225"
+        },
+        {
+          "person": "Masaki Shiode",
+          "person_id": "148468"
+        }
+      ]
+    }
+  ]
+}

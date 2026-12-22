@@ -1,0 +1,132 @@
+{
+  "id": 8067,
+  "name": "Monkey Punch no Sekai Alice",
+  "cast": [
+    {
+      "role": "Siegel",
+      "person": "Kenichi Ogata",
+      "person_id": "284"
+    },
+    {
+      "role": "Sennin",
+      "person": "Ikuya Sawaki",
+      "person_id": "1013"
+    },
+    {
+      "role": "Taisei",
+      "person": "Issei Futamata",
+      "person_id": "1015"
+    },
+    {
+      "role": "Alice",
+      "person": "Masako Katsuki",
+      "person_id": "1046"
+    },
+    {
+      "role": "Don Jirocho",
+      "person": "Yoshito Yasuhara",
+      "person_id": "2109"
+    },
+    {
+      "role": "Doctor",
+      "person": "Jōji Yanami",
+      "person_id": "2394"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Yūzō Aoki",
+          "person_id": "10364"
+        },
+        {
+          "person": "Kazunori Tanahashi",
+          "person_id": "19467"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Juttoku Yoshida",
+          "person_id": "30821"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Nagashi Tare",
+          "person_id": "48429"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Hiroki Sakaguchi",
+          "person_id": "118000"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Tatsuo Yanagino",
+          "person_id": "9433"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Junichi Mizuno",
+          "person_id": "19388"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Tatsuo Yanagino",
+          "person_id": "9433"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Etsuji Yamada",
+          "person_id": "14019"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yoshimitsu Takahashi",
+          "person_id": "1424"
+        }
+      ]
+    }
+  ]
+}

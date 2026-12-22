@@ -1,0 +1,310 @@
+{
+  "id": 2394,
+  "name": "Cinderella Boy",
+  "cast": [
+    {
+      "role": "Alice",
+      "person": "Kikuko Inoue",
+      "person_id": "542"
+    },
+    {
+      "role": "Rella Cindy Shirayuki",
+      "person": "Yumi Touma",
+      "person_id": "658"
+    },
+    {
+      "role": "Ranma Hinamatsuri",
+      "person": "Takehito Koyasu",
+      "person_id": "662"
+    },
+    {
+      "role": "Hook",
+      "person": "Tomomichi Nishimura",
+      "person_id": "1047"
+    },
+    {
+      "role": "Alamis de Panini",
+      "person": "Wataru Takagi",
+      "person_id": "1307"
+    },
+    {
+      "role": "Pinocchio",
+      "person": "Keiichi Sonobe",
+      "person_id": "4590"
+    },
+    {
+      "role": "Son Taijin",
+      "person": "Chafūrin",
+      "person_id": "4885"
+    },
+    {
+      "role": "Dr. Grimm",
+      "person": "Kaneta Kimotsuki",
+      "person_id": "7237"
+    },
+    {
+      "role": "Dorothy Ozu",
+      "person": "Junko Hori",
+      "person_id": "9122"
+    },
+    {
+      "role": "Wendy",
+      "person": "Sakiko Uran",
+      "person_id": "13603"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Tsuneo Tominaga",
+          "person_id": "8838"
+        }
+      ]
+    },
+    {
+      "task": "Series Composition",
+      "people": [
+        {
+          "person": "Michihiro Tsuchiya",
+          "person_id": "63946"
+        }
+      ]
+    },
+    {
+      "task": "Scenario",
+      "people": [
+        {
+          "person": "Mitsuyo Suenaga",
+          "person_id": "45073"
+        },
+        {
+          "person": "Michihiro Tsuchiya",
+          "person_id": "63946"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Mitsuyo Suenaga",
+          "person_id": "45073"
+        },
+        {
+          "person": "Michihiro Tsuchiya",
+          "person_id": "63946"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Kunitoshi Okajima",
+          "person_id": "615"
+        },
+        {
+          "person": "Setsuko Shibuichi",
+          "person_id": "8408"
+        },
+        {
+          "person": "Tsuneo Tominaga",
+          "person_id": "8838"
+        },
+        {
+          "person": "Kenichi Maejima",
+          "person_id": "9544"
+        },
+        {
+          "person": "Yūichirō Miyake",
+          "person_id": "11217"
+        },
+        {
+          "person": "Shuji Kawakami",
+          "person_id": "33116"
+        },
+        {
+          "person": "Seiji Okuda",
+          "person_id": "128474"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Kunitoshi Okajima",
+          "person_id": "615"
+        },
+        {
+          "person": "Yoshihiro Sugai",
+          "person_id": "2188"
+        },
+        {
+          "person": "Kiyoshi Egami",
+          "person_id": "4891"
+        },
+        {
+          "person": "Kenichi Maejima",
+          "person_id": "9544"
+        },
+        {
+          "person": "Masayuki Ōzeki",
+          "person_id": "11433"
+        },
+        {
+          "person": "Fumihiro Ueno",
+          "person_id": "20564"
+        },
+        {
+          "person": "Shuji Kawakami",
+          "person_id": "33116"
+        },
+        {
+          "person": "Mamoru Enomoto",
+          "person_id": "41489"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Kensaku Tanigawa",
+          "person_id": "49678"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Toshimitsu Kobayashi",
+          "person_id": "5028"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Maho Takahashi",
+          "person_id": "18554"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Toshimitsu Kobayashi",
+          "person_id": "5028"
+        },
+        {
+          "person": "Yukari Kobayashi",
+          "person_id": "8406"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Shinichi Suzuki",
+          "person_id": "4719"
+        },
+        {
+          "person": "Toshimitsu Kobayashi",
+          "person_id": "5028"
+        },
+        {
+          "person": "Yukari Kobayashi",
+          "person_id": "8406"
+        },
+        {
+          "person": "Shinichirō Minami",
+          "person_id": "10708"
+        },
+        {
+          "person": "Sadatoshi Matsuzaka",
+          "person_id": "22620"
+        },
+        {
+          "person": "Seiki Tanaka",
+          "person_id": "32784"
+        },
+        {
+          "person": "Fumiko Kon",
+          "person_id": "36536"
+        },
+        {
+          "person": "Kazumi Hasegawa",
+          "person_id": "41209"
+        },
+        {
+          "person": "Eiichi Tokura",
+          "person_id": "45068"
+        },
+        {
+          "person": "Hideaki Sakaguchi",
+          "person_id": "205461"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Konami Umi",
+          "person_id": "178115"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Hideo Takahashi",
+          "person_id": "5892"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hideo Okazaki",
+          "person_id": "1380"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Tetsuo Kanno",
+          "person_id": "61227"
+        },
+        {
+          "person": "Tetsuya Tsuchihashi",
+          "person_id": "68694"
+        },
+        {
+          "person": "Hiroaki Shigematsu",
+          "person_id": "92050"
+        }
+      ]
+    }
+  ]
+}

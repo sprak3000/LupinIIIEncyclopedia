@@ -1,0 +1,233 @@
+{
+  "id": 2096,
+  "name": "Lupin the 3rd: Napoleon's Dictionary",
+  "cast": [
+    {
+      "role": "Deputy Director McCallum",
+      "person": "Akio Ōtsuka",
+      "person_id": "459"
+    },
+    {
+      "role": "Eric",
+      "person": "Show Hayami",
+      "person_id": "724"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Chieko Kido",
+      "person": "Keiko Toda",
+      "person_id": "931"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Prime Minister Umibe",
+      "person": "Yōsuke Akimoto",
+      "person_id": "3061"
+    },
+    {
+      "role": "Chairman Martinbeck",
+      "person": "Tamio Ōki",
+      "person_id": "3559"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Old Scientist",
+      "person": "Kōichi Kitamura",
+      "person_id": "6566"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Robert Hawk",
+      "person": "Kei Yoshimizu",
+      "person_id": "58890"
+    },
+    {
+      "role": "Secretary Haker",
+      "person": "Tōru Ōhira",
+      "person_id": "68495"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Osamu Dezaki",
+          "person_id": "65"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Ryūtarō Nakamura",
+          "person_id": "39"
+        },
+        {
+          "person": "Jun Kawagoe",
+          "person_id": "4570"
+        },
+        {
+          "person": "Hidetoshi Owashi",
+          "person_id": "9434"
+        },
+        {
+          "person": "Shinsuke Terasawa",
+          "person_id": "15125"
+        },
+        {
+          "person": "Yōko Fukamachi",
+          "person_id": "83892"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Noboru Furuse",
+          "person_id": "10954"
+        },
+        {
+          "person": "Masaaki Kudō",
+          "person_id": "16804"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Hiroyuki Mitsumoto",
+          "person_id": "6491"
+        },
+        {
+          "person": "Daisuke Hatai",
+          "person_id": "83890"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Hideyuki Motohashi",
+          "person_id": "274"
+        },
+        {
+          "person": "Yasuchika Nagaoka",
+          "person_id": "4604"
+        },
+        {
+          "person": "Shinsuke Terasawa",
+          "person_id": "15125"
+        },
+        {
+          "person": "Masaki Hosoyama",
+          "person_id": "18291"
+        },
+        {
+          "person": "Ayumi Kudō",
+          "person_id": "83893"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Gorō Murata",
+          "person_id": "10032"
+        },
+        {
+          "person": "Atsuhiko Sugita",
+          "person_id": "12810"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "10392"
+        },
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "22788"
+        },
+        {
+          "person": "Hibiki Ito",
+          "person_id": "36189"
+        }
+      ]
+    }
+  ]
+}

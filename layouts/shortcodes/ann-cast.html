@@ -1,0 +1,25 @@
+{{- $id := .Page.Params.ann_id -}}
+{{- if $id -}}
+  {{- $key := printf "%d" $id -}}
+  {{- $ann := index hugo.Data.ann $key -}}
+  {{- if and $ann $ann.cast -}}
+<div class="credit-grid">
+  {{- range $ann.cast -}}
+    <div class="credit-role">{{ .role }}</div>
+    <div class="credit-person">
+      {{- if .person_id -}}
+        <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/encyclopedia/people.php?id={{ .person_id }}">{{ .person }}</a>
+      {{- else -}}
+        {{ .person }}
+      {{- end -}}
+    </div>
+  {{- end -}}
+</div>
+  {{- else -}}
+<p class="muted">No Japanese cast entries were returned by the Anime News Network API for this title.</p>
+  {{- end -}}
+<p class="ann-credit">
+  Cast data provided by <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/">Anime News Network</a>.
+  Check their <a target="_blank" rel="noreferrer noopener" href="https://www.animenewsnetwork.com/encyclopedia/anime.php?id={{ $id }}">official page</a> for any additional data not supplied through their API.
+</p>
+{{- end -}}

@@ -1,0 +1,174 @@
+{
+  "id": 4195,
+  "name": "Lupin III: Swallowtail Tattoo",
+  "cast": [
+    {
+      "role": "Rebecca Lambert",
+      "person": "Yuu Asakawa",
+      "person_id": "336"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hidehito Ueda",
+          "person_id": "1238"
+        }
+      ]
+    },
+    {
+      "task": "Scenario",
+      "people": [
+        {
+          "person": "Toshimichi Ōkawa",
+          "person_id": "28604"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hidehito Ueda",
+          "person_id": "1238"
+        },
+        {
+          "person": "Tetsuya Kobayashi",
+          "person_id": "207338"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Shigeki Awai",
+          "person_id": "30569"
+        },
+        {
+          "person": "Yasuyuki Shinozaki",
+          "person_id": "43195"
+        },
+        {
+          "person": "Tomio Yamauchi",
+          "person_id": "81309"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Akira Suzuki",
+          "person_id": "3146"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Tatsuya Oka",
+          "person_id": "9494"
+        },
+        {
+          "person": "Haruo Sotozaki",
+          "person_id": "11235"
+        },
+        {
+          "person": "Kazuhiro Oki",
+          "person_id": "11906"
+        },
+        {
+          "person": "Yoshio Mizumura",
+          "person_id": "12404"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Yoshio Mizumura",
+          "person_id": "12404"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        },
+        {
+          "person": "Rieko Ono",
+          "person_id": "36083"
+        }
+      ]
+    }
+  ]
+}

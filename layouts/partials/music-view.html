@@ -1,0 +1,65 @@
+{{- $albums := (site.GetPage "/music").Pages.ByWeight -}}
+{{- $current := . -}}
+{{- if .IsSection -}}
+  {{- $current = index $albums 0 -}}
+{{- end -}}
+<div class="page-header">
+  <h1>Music</h1>
+</div>
+<div class="music-sidebar-layout">
+  <nav class="music-nav-panel" aria-label="Albums">
+    <ul class="music-nav-list">
+      {{- range $albums -}}
+      {{- $active := eq .RelPermalink $current.RelPermalink -}}
+      <li>
+        <a class="music-nav-link{{ if $active }} active{{ end }}" href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>
+          {{- with .Params.image -}}
+            <img class="music-nav-thumb" src="{{ . }}" alt="" loading="lazy" />
+          {{- end -}}
+          <span class="music-nav-text">
+            <span class="music-nav-title">{{ .Title }}</span>
+            {{- with .Params.year -}}<span class="music-nav-year">{{ . }}</span>{{- end -}}
+          </span>
+        </a>
+      </li>
+      {{- end -}}
+    </ul>
+  </nav>
+  {{- with $current -}}
+  <article class="album-detail-panel">
+    <div class="album-header">
+      {{- with .Params.image -}}
+      <div class="album-cover-wrap">
+        <img src="{{ . }}" alt="{{ $current.Title }} CD cover" />
+      </div>
+      {{- end -}}
+      <div>
+        <h2 class="album-title">{{ .Title }}</h2>
+        {{- with .Params.album_meta -}}
+        <dl class="game-infobox-meta album-meta-table">
+          {{- range . -}}
+          <div class="game-infobox-row">
+            <dt>{{ .label }}</dt>
+            <dd>{{ .value }}</dd>
+          </div>
+          {{- end -}}
+        </dl>
+        {{- end -}}
+        {{- with .Params.related_anime_url -}}
+        <div class="ep-pill-row">
+          <a class="pill ep-ext-pill" href="{{ . }}">Anime: {{ $current.Params.related_anime_title }}</a>
+        </div>
+        {{- end -}}
+      </div>
+    </div>
+    {{- with .Params.tracks -}}
+    <h3 class="tracklist-heading">Tracklist ({{ len . }} {{ if eq (len .) 1 }}track{{ else }}tracks{{ end }})</h3>
+    <ol class="tracklist">
+      {{- range . -}}
+        <li>{{ . }}</li>
+      {{- end -}}
+    </ol>
+    {{- end -}}
+  </article>
+  {{- end -}}
+</div>

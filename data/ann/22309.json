@@ -1,0 +1,136 @@
+{
+  "id": 22309,
+  "name": "Lupin III THE FIRST",
+  "cast": [
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Kōichi Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "5728"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Geralt",
+      "person": "Tatsuya Fujiwara",
+      "person_id": "17733"
+    },
+    {
+      "role": "Laëtitia",
+      "person": "Suzu Hirose",
+      "person_id": "135593"
+    },
+    {
+      "role": "Lambert",
+      "person": "Kōtarō Yoshida",
+      "person_id": "182335"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Takashi Yamazaki",
+          "person_id": "14760"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Takashi Yamazaki",
+          "person_id": "14760"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Shuji Abe",
+          "person_id": "20424"
+        },
+        {
+          "person": "Hibiki Ito",
+          "person_id": "36189"
+        },
+        {
+          "person": "Hiroyasu Shinohara",
+          "person_id": "178095"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Kōji Nozaki",
+          "person_id": "84897"
+        },
+        {
+          "person": "Naoaki Kitajima",
+          "person_id": "128191"
+        },
+        {
+          "person": "Takeshi Itō",
+          "person_id": "294681"
+        }
+      ]
+    }
+  ]
+}

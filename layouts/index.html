@@ -1,0 +1,63 @@
+{{ define "main" }}
+{{- $archivePool := slice -}}
+{{- range .Site.RegularPages -}}
+  {{- if and .Params.image (ne .Section "random-loot") (ne .Section "profile") -}}
+    {{- $archivePool = $archivePool | append . -}}
+  {{- end -}}
+{{- end -}}
+
+{{- $playlists := slice
+  (dict "id" "PL1145010B3E6D78A9" "vid" "mL3HSK2p2f0" "vids" "mL3HSK2p2f0,h1ZYvXnVUyw,fndl4uRQZ-U" "title" "General Videos")
+  (dict "id" "PLD504FA8A2FF49040" "vid" "QAQMD9GAAUs" "vids" "QAQMD9GAAUs,KoDPtbKkd0Y,zQSpv2HdcrA,_-hURPMKJDY,hbIHsuoQDwA,PjlL_vlFGRw,5EdAARcI4v4,F5oUEuD7wHU,llZl2Dq_fa0" "title" "Cosplay Videos")
+  (dict "id" "PL7858F758B14A98E2" "vid" "SUrnaYgV394" "vids" "SUrnaYgV394,Z3Tu2ncDdlY,7hvg7fovg9E,-U591Al9KF8,wpsAFYumk54,S2V0a1MECYk,xTy8oxfnfJQ,o1b9R26VRbA,pIi88qEH_SA,jhbfnEI8WLo,FPxZ4rLv9ds,YyOB-SMhk7Q,Ra8xHwlDNYA,SMzV7dJ2kX0,kiuUlFW2mzY" "title" "Fan Music")
+  (dict "id" "PL8BD19B856E8F9AD5" "vid" "o7W4QD4ez9I" "vids" "o7W4QD4ez9I,h-kPm_TXwdM" "title" "Theme Songs")
+  (dict "id" "PLB81906A278D3BF40" "vid" "X2lPWNJV_jo" "vids" "X2lPWNJV_jo,aILhUIggQlY" "title" "Fan-Made Music Videos")
+  (dict "id" "PL16A286C159827823" "vid" "zQ0uQAsR4z0" "vids" "zQ0uQAsR4z0,SHrGACaYsHM,TAsAHvMWIEs" "title" "Fan-Made Films")
+-}}
+{{- $first := index $playlists 0 -}}
+
+<div class="section-heading" style="margin-top:0;">
+  <h2>From the Archive</h2>
+</div>
+<div class="carousel-stage">
+  <button type="button" class="carousel-btn carousel-arrow carousel-prev" id="carousel-prev" aria-label="Previous entries">&#8249;</button>
+  <button type="button" class="carousel-btn carousel-arrow carousel-next" id="carousel-next" aria-label="Next entries">&#8250;</button>
+  <div class="carousel-track" id="archive-carousel" role="region" aria-label="Random highlights from the Lupin III Encyclopedia">
+    {{- range $archivePool -}}
+      <div class="carousel-card">
+        {{ partial "tile.html" . }}
+      </div>
+    {{- end -}}
+  </div>
+</div>
+
+<div class="section-heading">
+  <h2>Videos</h2>
+</div>
+<div class="games-sidebar-layout" data-yt-switcher>
+  <nav class="games-side-panel" aria-label="YouTube playlists">
+    {{- range $i, $pl := $playlists -}}
+    <button type="button" class="side-btn{{ if eq $i 0 }} active{{ end }}" data-yt-id="{{ $pl.id }}" data-yt-vid="{{ $pl.vid }}" data-yt-vids="{{ $pl.vids }}" data-yt-title="{{ $pl.title }}"{{ if eq $i 0 }} aria-current="true"{{ end }}>
+      <span>{{ $pl.title }}</span>
+    </button>
+    {{- end -}}
+  </nav>
+
+  <section class="panel yt-stage-panel">
+    <div class="yt-stage-head">
+      <h3 class="yt-stage-title" data-yt-heading>{{ $first.title }}</h3>
+      <a class="pill ep-ext-pill" data-yt-ext href="https://www.youtube.com/playlist?list={{ $first.id }}" target="_blank" rel="noreferrer noopener">Open on YouTube</a>
+    </div>
+    <div class="video-embed">
+      <iframe
+        data-yt-frame
+        src="https://www.youtube.com/embed/{{ $first.vid }}?playlist={{ $first.vids }}"
+        title="{{ $first.title }} — Lupin III Encyclopedia YouTube Playlist"
+        loading="lazy"
+        referrerpolicy="strict-origin-when-cross-origin"
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+        allowfullscreen></iframe>
+    </div>
+  </section>
+</div>
+{{ end }}

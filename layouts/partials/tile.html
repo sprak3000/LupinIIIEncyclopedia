@@ -1,0 +1,25 @@
+{{- $p := . -}}
+<a class="tile" href="{{ $p.RelPermalink }}">
+  <div class="tile-media">
+    {{- with $p.Params.image -}}
+      <img class="cover" src="{{ . }}" alt="" loading="lazy" />
+    {{- else -}}
+      <span class="tile-placeholder">{{ $p.Params.category_label | default "Archive" }}</span>
+    {{- end -}}
+  </div>
+  <div class="tile-body">
+    <div class="tile-title-row">
+      <div class="tile-title">{{ $p.Title }}</div>
+      {{- with $p.Params.jacket -}}
+        <span class="jacket-pill jacket-{{ . }}">{{ . | title }}</span>
+      {{- end -}}
+    </div>
+    {{- $cat := $p.Params.system | default ($p.Params.category_label | default ($p.Section | title)) -}}
+    {{- if or $cat $p.Params.year -}}
+    <div class="tile-tags">
+      {{- with $cat -}}<span class="cart-tag cart-tag-inline">{{ . }}</span>{{- end -}}
+      {{- with $p.Params.year -}}<span class="cart-tag cart-tag-inline">{{ . }}</span>{{- end -}}
+    </div>
+    {{- end -}}
+  </div>
+</a>

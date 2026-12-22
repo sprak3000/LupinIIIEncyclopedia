@@ -1,0 +1,192 @@
+{
+  "id": 2098,
+  "name": "Lupin III: Farewell to Nostradamus",
+  "cast": [
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Julia",
+      "person": "Yumi Adachi",
+      "person_id": "45553"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Chief Director",
+      "people": [
+        {
+          "person": "Toshiya Ito",
+          "person_id": "45534"
+        }
+      ]
+    },
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Takeshi Shirato",
+          "person_id": "5559"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Hiroshi Kashiwabara",
+          "person_id": "16032"
+        },
+        {
+          "person": "Toshiya Ito",
+          "person_id": "45534"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Kazuhide Tomonaga",
+          "person_id": "450"
+        },
+        {
+          "person": "Takeshi Shirato",
+          "person_id": "5559"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        },
+        {
+          "person": "Keiichiro Furuya",
+          "person_id": "62764"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Tadashi Kudo",
+          "person_id": "10192"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hajime Hasegawa",
+          "person_id": "6547"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Hidehiko Takei",
+          "person_id": "2001"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Kōji Takeuchi",
+          "person_id": "6642"
+        },
+        {
+          "person": "Tadahito Matsumoto",
+          "person_id": "22788"
+        },
+        {
+          "person": "Hibiki Ito",
+          "person_id": "36189"
+        }
+      ]
+    }
+  ]
+}

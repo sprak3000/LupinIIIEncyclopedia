@@ -1,0 +1,285 @@
+{
+  "id": 15561,
+  "name": "Lupin the 3rd: Princess of the Breeze!",
+  "cast": [
+    {
+      "role": "Mister G",
+      "person": "Shigeru Chiba",
+      "person_id": "427"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Kōichi Yamadera",
+      "person_id": "1009"
+    },
+    {
+      "role": "Goemon Ishikawa",
+      "person": "Daisuke Namikawa",
+      "person_id": "1289"
+    },
+    {
+      "role": "Baby Ramu",
+      "person": "Tomoko Kaneda",
+      "person_id": "1375"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Villa",
+      "person": "Jin Yamanoi",
+      "person_id": "2377"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Miyuki Sawashiro",
+      "person_id": "5735"
+    },
+    {
+      "role": "Shion",
+      "person": "Hiroshi Kamiya",
+      "person_id": "5902"
+    },
+    {
+      "role": "Carmilla",
+      "person": "Akeno Watanabe",
+      "person_id": "6844"
+    },
+    {
+      "role": "Ziva",
+      "person": "Takayuki Sugō",
+      "person_id": "8091"
+    },
+    {
+      "role": "Koshare",
+      "person": "Taiten Kusunoki",
+      "person_id": "18813"
+    },
+    {
+      "role": "Bernard",
+      "person": "Junichi Suwabe",
+      "person_id": "48696"
+    },
+    {
+      "role": "Rasha",
+      "person": "Kanako Miyamoto",
+      "person_id": "63380"
+    },
+    {
+      "role": "Yutika",
+      "person": "Yui Ishikawa",
+      "person_id": "63509"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Takaomi Kanasaki",
+          "person_id": "99659"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Shigeru Morita",
+          "person_id": "18240"
+        },
+        {
+          "person": "Tōko Machida",
+          "person_id": "75184"
+        },
+        {
+          "person": "Katsurō Hidaka",
+          "person_id": "114061"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Takaomi Kanasaki",
+          "person_id": "99659"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Shunji Yoshida",
+          "person_id": "3895"
+        },
+        {
+          "person": "Nana Harada",
+          "person_id": "21295"
+        },
+        {
+          "person": "Rokō Ogiwara",
+          "person_id": "34655"
+        },
+        {
+          "person": "Yūsuke Onoda",
+          "person_id": "80280"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Takahiro Kagami",
+          "person_id": "12527"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Yoshito Takamine",
+          "person_id": "78390"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Takahiro Kagami",
+          "person_id": "12527"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Atsushi Aono",
+          "person_id": "5113"
+        },
+        {
+          "person": "Hideaki Shimada",
+          "person_id": "11756"
+        },
+        {
+          "person": "Junko Yamanaka",
+          "person_id": "12396"
+        },
+        {
+          "person": "Atsushi Hasebe",
+          "person_id": "21669"
+        },
+        {
+          "person": "Kazuko Hayakawa",
+          "person_id": "30031"
+        },
+        {
+          "person": "Chiyo Hosokawa",
+          "person_id": "34461"
+        },
+        {
+          "person": "Madoka Ozawa",
+          "person_id": "41316"
+        },
+        {
+          "person": "Yoshio Usuda",
+          "person_id": "43185"
+        },
+        {
+          "person": "Katsuyuki Takahashi",
+          "person_id": "44553"
+        },
+        {
+          "person": "Ryousuke Sekiguchi",
+          "person_id": "44786"
+        },
+        {
+          "person": "Mieko Ogata",
+          "person_id": "49799"
+        },
+        {
+          "person": "Ippei Ichii",
+          "person_id": "52765"
+        },
+        {
+          "person": "Nanae Yonemoto",
+          "person_id": "79587"
+        }
+      ]
+    },
+    {
+      "task": "Sound Director",
+      "people": [
+        {
+          "person": "Yōji Shimizu",
+          "person_id": "48340"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Shigemitsu Hamao",
+          "person_id": "98568"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Yosuke Tsuruki",
+          "person_id": "30756"
+        },
+        {
+          "person": "Atsushi Kirimoto",
+          "person_id": "122486"
+        }
+      ]
+    }
+  ]
+}

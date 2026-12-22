@@ -1,0 +1,168 @@
+{
+  "id": 127,
+  "name": "Lupin III: The Castle of Cagliostro",
+  "cast": [
+    {
+      "role": "Lady Clarisse de Cagliostro",
+      "person": "Sumi Shimamoto",
+      "person_id": "787"
+    },
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Count Cagliostro",
+      "person": "Tarō Ishida",
+      "person_id": "12272"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        },
+        {
+          "person": "Haruya Yamazaki",
+          "person_id": "3976"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Original story",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Hayao Miyazaki",
+          "person_id": "51"
+        },
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Shichirō Kobayashi",
+          "person_id": "251"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Hirokata Takahashi",
+          "person_id": "584"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Tetsuo Katayama",
+          "person_id": "9429"
+        }
+      ]
+    }
+  ]
+}

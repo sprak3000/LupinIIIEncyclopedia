@@ -1,0 +1,149 @@
+{
+  "id": 1040,
+  "name": "Lupin the 3rd: The Mystery of Mamo",
+  "cast": [
+    {
+      "role": "Arsene Lupin III",
+      "person": "Yasuo Yamada",
+      "person_id": "788"
+    },
+    {
+      "role": "Jigen Daisuke",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Mamo/Howard Lockwood",
+      "person": "Kō Nishimura",
+      "person_id": "42647"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Sōji Yoshikawa",
+          "person_id": "4056"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Sōji Yoshikawa",
+          "person_id": "4056"
+        },
+        {
+          "person": "Atsushi Yamatoya",
+          "person_id": "10323"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Yoshio Kabashima",
+          "person_id": "5422"
+        },
+        {
+          "person": "Yūzō Aoki",
+          "person_id": "10364"
+        }
+      ]
+    },
+    {
+      "task": "Art",
+      "people": [
+        {
+          "person": "Yukio Abe",
+          "person_id": "66"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Yoshio Kabashima",
+          "person_id": "5422"
+        },
+        {
+          "person": "Yūzō Aoki",
+          "person_id": "10364"
+        }
+      ]
+    },
+    {
+      "task": "Mechanical design",
+      "people": [
+        {
+          "person": "Yasuo Ōtsuka",
+          "person_id": "3222"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Keishichi Kuroki",
+          "person_id": "3342"
+        }
+      ]
+    },
+    {
+      "task": "Executive producer",
+      "people": [
+        {
+          "person": "Yutaka Fujioka",
+          "person_id": "8501"
+        }
+      ]
+    }
+  ]
+}

@@ -1,5 +1,12 @@
 # CHANGELOG
 
+## 4.0.0 - 2026 December 22
+
+### Enhancements
+
+- Updated site design.
+- Transitioned to hugo for static site generation.
+
 ## 3.8.0 - 2026 August 24
 
 ### Enhancements:

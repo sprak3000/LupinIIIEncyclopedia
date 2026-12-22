@@ -1,0 +1,227 @@
+{
+  "id": 8335,
+  "name": "Lupin III: Elusiveness of the Fog",
+  "cast": [
+    {
+      "role": "Iseka",
+      "person": "Houko Kuwashima",
+      "person_id": "281"
+    },
+    {
+      "role": "Eshika",
+      "person": "Akira Ishida",
+      "person_id": "443"
+    },
+    {
+      "role": "Daisuke Jigen",
+      "person": "Kiyoshi Kobayashi",
+      "person_id": "2170"
+    },
+    {
+      "role": "Goemon Ishikawa XIII",
+      "person": "Makio Inoue",
+      "person_id": "2379"
+    },
+    {
+      "role": "Fujiko Mine",
+      "person": "Eiko Masuyama",
+      "person_id": "4219"
+    },
+    {
+      "role": "Arsène Lupin III",
+      "person": "Kanichi Kurita",
+      "person_id": "5439"
+    },
+    {
+      "role": "Obitaki",
+      "person": "Takeshi Watabe",
+      "person_id": "10135"
+    },
+    {
+      "role": "Inspector Zenigata",
+      "person": "Gorō Naya",
+      "person_id": "15629"
+    },
+    {
+      "role": "Takaya's Father",
+      "person": "Taiten Kusunoki",
+      "person_id": "18813"
+    },
+    {
+      "role": "Kyōsuke Make",
+      "person": "Shidō Nakamura",
+      "person_id": "21647"
+    },
+    {
+      "role": "Takaya",
+      "person": "Shōtarō Ōkubo",
+      "person_id": "57262"
+    },
+    {
+      "role": "Ofumi",
+      "person": "Mari Sekine",
+      "person_id": "66334"
+    },
+    {
+      "role": "Hasama",
+      "person": "Takamaru Seko",
+      "person_id": "103436"
+    }
+  ],
+  "staff": [
+    {
+      "task": "Director",
+      "people": [
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        }
+      ]
+    },
+    {
+      "task": "Script",
+      "people": [
+        {
+          "person": "Yoshifumi Fukushima",
+          "person_id": "15012"
+        }
+      ]
+    },
+    {
+      "task": "Screenplay",
+      "people": [
+        {
+          "person": "Yuka Yamada",
+          "person_id": "45768"
+        }
+      ]
+    },
+    {
+      "task": "Storyboard",
+      "people": [
+        {
+          "person": "Toshihiko Masuda",
+          "person_id": "6641"
+        },
+        {
+          "person": "Nobuo Tomizawa",
+          "person_id": "6644"
+        },
+        {
+          "person": "Yūzō Satō",
+          "person_id": "12273"
+        },
+        {
+          "person": "Yutaka Mizuki",
+          "person_id": "47556"
+        }
+      ]
+    },
+    {
+      "task": "Unit Director",
+      "people": [
+        {
+          "person": "Takahiro Ikezoe",
+          "person_id": "46901"
+        }
+      ]
+    },
+    {
+      "task": "Music",
+      "people": [
+        {
+          "person": "Yuji Ohno",
+          "person_id": "9423"
+        }
+      ]
+    },
+    {
+      "task": "Original Concept",
+      "people": [
+        {
+          "person": "Maurice Leblanc",
+          "person_id": "63263"
+        }
+      ]
+    },
+    {
+      "task": "Original creator",
+      "people": [
+        {
+          "person": "Monkey Punch",
+          "person_id": "41"
+        }
+      ]
+    },
+    {
+      "task": "Character Design",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Art Director",
+      "people": [
+        {
+          "person": "Seiji Sugawara",
+          "person_id": "11378"
+        }
+      ]
+    },
+    {
+      "task": "Chief Animation Director",
+      "people": [
+        {
+          "person": "Satoshi Hirayama",
+          "person_id": "6399"
+        }
+      ]
+    },
+    {
+      "task": "Animation Director",
+      "people": [
+        {
+          "person": "Kenji Hachizaki",
+          "person_id": "6645"
+        },
+        {
+          "person": "Noboru Furuse",
+          "person_id": "10954"
+        },
+        {
+          "person": "Ichirō Ogawa",
+          "person_id": "15694"
+        },
+        {
+          "person": "Hiroaki Imaki",
+          "person_id": "36491"
+        }
+      ]
+    },
+    {
+      "task": "Director of Photography",
+      "people": [
+        {
+          "person": "Junko Miyakawa",
+          "person_id": "24859"
+        }
+      ]
+    },
+    {
+      "task": "Producer",
+      "people": [
+        {
+          "person": "Toshio Nakatani",
+          "person_id": "2091"
+        },
+        {
+          "person": "Yasumichi Ozaki",
+          "person_id": "2092"
+        }
+      ]
+    }
+  ]
+}

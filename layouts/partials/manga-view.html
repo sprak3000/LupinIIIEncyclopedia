@@ -1,0 +1,24 @@
+{{- $series := (site.GetPage "/manga").Pages.ByWeight -}}
+{{- $current := . -}}
+{{- if .IsSection -}}
+  {{- $current = index $series 0 -}}
+{{- end -}}
+<div class="page-header">
+  <h1>Manga</h1>
+</div>
+<div class="games-sidebar-layout">
+  <nav class="games-side-panel" aria-label="Manga series">
+    {{- range $series -}}
+    {{- $active := eq .RelPermalink $current.RelPermalink -}}
+    <a class="side-btn{{ if $active }} active{{ end }}" href="{{ .RelPermalink }}"{{ if $active }} aria-current="page"{{ end }}>
+      <span>{{ .Title }}</span>
+    </a>
+    {{- end -}}
+  </nav>
+  {{- with $current -}}
+  <article class="panel dossier-content clearfix" style="min-width:0;">
+    <h2 style="margin-top:0;">{{ .Title }}</h2>
+    {{ .Content }}
+  </article>
+  {{- end -}}
+</div>
